@@ -1,9 +1,22 @@
 {
- "v": "1.20.3",
+ "v": "1.21.0",
  "date": "2026-12-23",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.21.0",
+   "date": "2026-12-23",
+   "titre": "Équilibrage des classes et désenchantement",
+   "points": [
+    "Protecteurs : les quatre se valent enfin au niveau 80. L’armure, la parade et le bouclier ne servaient presque à rien contre les boss de feu, d’ombre ou d’un autre élément, soit plus d’un boss sur deux. Ils arrêtent maintenant leurs coups portés de près. Ces boss frappent 15 % plus fort en échange. Le guerrier protection y gagne le plus.",
+    "Soutiens : Malédiction et Amélioration donnent un peu moins de bonus au groupe. Ils restent les plus utiles à une équipe, sans être obligatoires.",
+    "Meutes : Ombre (prêtre), Affliction, Démonologie, Destruction, Élémentaire et Survie font bien plus de dégâts contre plusieurs ennemis. Ombre (voleur), Combat, Vindicte et Précision un peu moins.",
+    "Début de partie : Maîtrise des bêtes, Invocation, Ombre et Assassinat (voleur) sont plus forts à bas niveau. Arcanes et Discipline y sont un peu moins forts.",
+    "Automatisation d’un groupe : « Désenchanter les objets » va maintenant jusqu’à « Épique et moins » et « Légendaire et moins ». Un objet épique ou légendaire qui améliorerait un de vos héros est toujours gardé, même s’il est dans un autre groupe. Un nouvel interrupteur ajoute les objets uniques et d’ensemble.",
+    "Sac de la guilde : « Épique et moins » et « Légendaire et moins » dans la sélection multiple. La confirmation compte les objets précieux et prévient si l’un d’eux améliorerait un héros."
+   ]
+  },
   {
    "v": "1.20.3",
    "date": "2026-12-23",
@@ -91,21 +104,8 @@
     "« Annuler » reprend l’affichage d’avant, « Tout remettre en place » celui d’origine. Le combat se recentre dans la place libre.",
     "Application Windows : le jeu ouvert cherche une nouvelle version toutes les cinq minutes, et « Chercher une mise à jour » répond tout de suite (Paramètres > À propos)."
    ]
-  },
-  {
-   "v": "1.16.0",
-   "date": "2026-12-23",
-   "titre": "Jusqu’à 144 images par seconde",
-   "points": [
-    "Le jeu suit maintenant les écrans rapides, jusqu’à 144 images par seconde. Il faut que Windows soit réglé sur la fréquence de votre écran.",
-    "Décor et déplacements : ils avançaient par à-coups, dix fois par seconde. Ils bougent maintenant à chaque image, même sur un écran ordinaire.",
-    "Écrans rapides : deux fois plus de poses pour la marche et les attaques. Les dessins, eux, ne changent pas.",
-    "Les barres de vie et de ressource des héros glissent au lieu de sauter.",
-    "Si l’ordinateur ne suit pas, le jeu saute des images à intervalle régulier plutôt que de saccader.",
-    "Paramètres > Affichage > Images par seconde : 20, 30, 60, 120, 144 ou sans limite, avec la fréquence de l’écran et la cadence mesurée en jeu."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.20.3.igcmaj",
- "taille": 565658
+ "fichier": "Idle-Guild-Chronicles-1.21.0.igcmaj",
+ "taille": 567425
 }
