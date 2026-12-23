@@ -1,9 +1,20 @@
 {
- "v": "1.20.1",
+ "v": "1.20.2",
  "date": "2026-12-23",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.20.2",
+   "date": "2026-12-23",
+   "titre": "La Mère-Lune et la page de guilde",
+   "points": [
+    "Mémoire de la Mère-Lune : un groupe assez fort pour la vaincre gagne tout de suite. Avant, le combat restait figé jusqu’à la fin des 2 min 30. Le temps qui reste à tenir s’affiche sous sa barre de vie.",
+    "Guilde : tout tient dans la fenêtre. Bienfaits, niveau de guilde et calendrier sont sous le village, sans avoir à descendre.",
+    "Taverne : une ligne par candidat, avec son rôle, sa personnalité, le bonus qu’elle donne et son prix. Tous se voient d’un coup d’œil.",
+    "Bibliothèque : une ligne par recherche, elle aussi."
+   ]
+  },
   {
    "v": "1.20.1",
    "date": "2026-12-23",
@@ -97,19 +108,8 @@
     "Un groupe de dix ou vingt peut aussi faire les donjons : cinq héros partent à chaque fois, avec un protecteur et un soigneur, et tout le monde joue autant.",
     "Pendant la partie, le cadre de droite montre où en est le tour et ce qui vient ensuite, avec « Passer au suivant »."
    ]
-  },
-  {
-   "v": "1.14.0",
-   "date": "2026-12-23",
-   "titre": "Mise à jour en un clic, dans le jeu",
-   "points": [
-    "Quand une nouvelle version sort, une fenêtre s’ouvre dans le jeu avec ses nouveautés.",
-    "« Installer maintenant » fait tout : le téléchargement se fait pendant que vos héros se battent, la partie est enregistrée, puis le jeu se rouvre à jour, sans repasser par le lanceur.",
-    "« Plus tard » referme la fenêtre ; le bouton « Mise à jour », en haut, la rouvre.",
-    "Le jeu ouvert cherche une nouvelle version toutes les demi-heures, au lieu de toutes les trois heures."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.20.1.igcmaj",
- "taille": 565443
+ "fichier": "Idle-Guild-Chronicles-1.20.2.igcmaj",
+ "taille": 565920
 }
