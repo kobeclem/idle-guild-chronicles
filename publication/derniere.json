@@ -1,0 +1,111 @@
+{
+ "v": "1.15.0",
+ "date": "2026-12-23",
+ "coquille": "1.3.0",
+ "sauvegarde": 5,
+ "notes": [
+  {
+   "v": "1.15.0",
+   "date": "2026-12-23",
+   "titre": "Le tour des donjons et des raids",
+   "points": [
+    "« Faire le tour » : le groupe enchaîne les donjons ou les raids tout seul. Dès que l’un est fini, il part pour le suivant, même quand le jeu est fermé.",
+    "À lancer depuis Donjons, Raids, Groupes ou « Changer » de mission. Choisissez les lieux, la difficulté, par où commencer et le nombre de passages.",
+    "Difficulté automatique : la plus haute que le groupe réussit. S’il échoue, il retente une difficulté en dessous, et les clés montent avec ses réussites.",
+    "Raids : toutes les difficultés qui ont encore leur butin complet passent d’abord. Un raid vidé revient de lui-même quand son butin est de nouveau disponible.",
+    "Un groupe de dix ou vingt peut aussi faire les donjons : cinq héros partent à chaque fois, avec un protecteur et un soigneur, et tout le monde joue autant.",
+    "Pendant la partie, le cadre de droite montre où en est le tour et ce qui vient ensuite, avec « Passer au suivant »."
+   ]
+  },
+  {
+   "v": "1.14.0",
+   "date": "2026-12-23",
+   "titre": "Mise à jour en un clic, dans le jeu",
+   "points": [
+    "Quand une nouvelle version sort, une fenêtre s’ouvre dans le jeu avec ses nouveautés.",
+    "« Installer maintenant » fait tout : le téléchargement se fait pendant que vos héros se battent, la partie est enregistrée, puis le jeu se rouvre à jour, sans repasser par le lanceur.",
+    "« Plus tard » referme la fenêtre ; le bouton « Mise à jour », en haut, la rouvre.",
+    "Le jeu ouvert cherche une nouvelle version toutes les demi-heures, au lieu de toutes les trois heures."
+   ]
+  },
+  {
+   "v": "1.13.0",
+   "date": "2026-12-23",
+   "titre": "Le jeu prend tout l’écran",
+   "points": [
+    "Le combat occupe toute la fenêtre. La vie du groupe, les compteurs, le butin et l’activité en cours se posent par-dessus, en transparence.",
+    "Les menus sont des icônes, à gauche. Chacun s’ouvre dans une fenêtre au-dessus du jeu, qui continue derrière. Le titre la déplace, le coin doré la redimensionne ; la croix, Échap ou la même touche la ferme.",
+    "Plusieurs fenêtres à la fois : le personnage à gauche, le sac à droite, et un objet se glisse de l’un à l’autre.",
+    "Grands groupes et raids : une grille montre la vie et la ressource de chaque héros. Un clic ouvre sa fiche.",
+    "À votre goût : le bouton aux quatre flèches, en haut à droite, déplace ou masque chaque cadre et règle sa transparence. Tout est retenu.",
+    "F11, ou le bouton d’à côté, retire aussi les bords de la fenêtre.",
+    "Vous préférez l’ancien affichage ? Paramètres > Affichage > Disposition > Classique. Il revient de lui-même quand la fenêtre est trop petite.",
+    "Mises à jour mieux protégées : le lanceur n’accepte que les fichiers scellés par l’auteur du jeu."
+   ]
+  },
+  {
+   "v": "1.12.0",
+   "date": "2026-12-23",
+   "titre": "Savoir où farmer",
+   "points": [
+    "Donjons et Raids : une table de butin sous la liste, avec chaque objet unique, son boss, sa chance de tomber et les héros qu’il renforcerait.",
+    "Les chances sont les vraies : la table et le jeu lisent les mêmes chiffres, et ils suivent la difficulté, la clé et le groupe choisis.",
+    "Pièces d’ensemble : la chance d’en voir tomber une, et celles que chacun possède déjà.",
+    "« Où farmer ? » : pour un héros ou toute la guilde, les endroits où l’on gagne le plus, avec la chance d’y trouver mieux et le gain moyen. À ouvrir depuis Donjons, Raids ou la fiche d’un héros.",
+    "Emplacement par emplacement : cliquez une pièce portée, puis « Où trouver mieux ? »."
+   ]
+  },
+  {
+   "v": "1.11.0",
+   "date": "2026-12-23",
+   "titre": "Toute la guilde équipée d’un coup",
+   "points": [
+    "Personnages > « Tout optimiser » : les priorités de statistiques de chaque héros sont mesurées à nouveau en combat simulé, puis chacun reçoit la meilleure tenue possible.",
+    "Le sac est partagé : une pièce va à celui qui y gagne le plus, avec un avantage au tank puis au soigneur. Rien n’est pris à un héros que vous n’avez pas choisi.",
+    "Le calcul se fait pendant que vous jouez. À la fin, le gain de chacun est affiché, et tout peut être annulé.",
+    "« Équiper au mieux » essaie lui aussi les pièces en combat simulé, au lieu de se fier à une estimation.",
+    "Les ensembles et les effets légendaires sont comptés à leur vraie valeur : les estimations de certains héros changent un peu.",
+    "Changer de spécialisation oublie les anciennes priorités de statistiques, qui ne valaient plus rien.",
+    "Les chiffres 6 et 9 sont redessinés : on ne confond plus un 6 et un 8."
+   ]
+  },
+  {
+   "v": "1.10.1",
+   "date": "2026-12-23",
+   "titre": "Les mises à jour arrivent seules",
+   "points": [
+    "À l’ouverture, le lanceur cherche lui-même s’il existe une version plus récente, et vous la propose.",
+    "Un clic suffit pour l’installer : plus aucun fichier à télécharger vous-même.",
+    "Sans connexion, rien ne change : le lanceur s’ouvre et le jeu se lance comme avant.",
+    "Cette recherche se coupe dans les réglages du lanceur (l’engrenage)."
+   ]
+  },
+  {
+   "v": "1.10.0",
+   "date": "2026-12-23",
+   "titre": "Les talents, de haut en bas",
+   "points": [
+    "Deux arbres côte à côte : celui de la classe et celui de la spécialisation. Un point sur trois va au premier, les autres au second.",
+    "On descend palier après palier, en suivant les traits. Le niveau où s’ouvre chaque palier est écrit à gauche, et ceux du niveau 80 sont tout en bas.",
+    "Plus besoin de remonter à haut niveau : un talent n’apparaît plus jamais au-dessus de ceux que vous avez déjà pris.",
+    "Les choix entre trois talents tiennent dans une seule case. Changer d’avis ne coûte rien.",
+    "Vos héros gardent leurs points : ils ont été replacés, en commençant par les talents que vous aviez choisis.",
+    "Dégâts, soins et monstres sont réajustés aux nouveaux arbres."
+   ]
+  },
+  {
+   "v": "1.9.0",
+   "date": "2026-12-23",
+   "titre": "Le combat se lit d’un coup d’œil",
+   "points": [
+    "Grosses compétences : quand un héros en lance une, son icône s’affiche au-dessus de lui avec le temps qu’il lui reste.",
+    "Boss : les dégâts sur la durée et les affaiblissements posés par vos héros s’affichent sous sa barre de vie, avec temps restant et cumuls.",
+    "Survolez une icône pour lire ce que fait l’effet et qui l’a lancé.",
+    "En raid, le même effet posé par plusieurs héros tient dans une seule icône.",
+    "Les deux affichages se coupent dans Paramètres > Affichage."
+   ]
+  }
+ ],
+ "fichier": "Idle-Guild-Chronicles-1.15.0.igcmaj",
+ "taille": 541075
+}

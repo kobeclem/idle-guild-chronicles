@@ -1,0 +1,67 @@
+# Bouton « Publier » : met en ligne la version rangée dans le dossier publication/.
+# Il ne part jamais tout seul : quelqu'un doit cliquer sur « Run workflow ».
+name: Publier
+run-name: Publier la mise à jour
+
+on:
+  workflow_dispatch:
+    inputs:
+      nettoyer:
+        description: "Retirer aussi l'ancien projet.zip de la version 1.12.0 (il contient l'ancienne clé secrète)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: publier
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Mettre la version en ligne
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" depot
+          cd depot/publication
+
+          v=$(jq -r .v derniere.json)
+          f=$(jq -r .fichier derniere.json)
+          [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Numéro de version illisible."; exit 1; }
+          [ "$f" = "Idle-Guild-Chronicles-$v.igcmaj" ] && [ -f "$f" ] || { echo "::error::Le fichier de la version $v manque."; exit 1; }
+          [ "$(stat -c %s "$f")" = "$(jq -r .taille derniere.json)" ] || { echo "::error::Le fichier de la version $v est incomplet."; exit 1; }
+
+          if gh release view "v$v" > /dev/null 2>&1; then
+            echo "::notice::La version $v est déjà en ligne, rien à faire."
+            exit 0
+          fi
+
+          # l'installateur est trop lourd pour le dépôt : on reprend le plus récent déjà publié, il se met à jour tout seul
+          inst=""
+          for t in $(gh release list --limit 30 --exclude-drafts --json tagName --jq '.[].tagName'); do
+            if gh release download "$t" --pattern '*-installation.exe' --dir installateur 2> /dev/null; then
+              inst=$(ls installateur/*-installation.exe | head -n 1)
+              break
+            fi
+          done
+
+          jq -r '.notes[0].points[] | "- " + .' derniere.json > notes.md
+          printf '\nDéjà joueur : la mise à jour est proposée dans le jeu, ou à son ouverture.\n' >> notes.md
+          if [ -n "$inst" ]; then
+            printf 'Nouveau joueur : téléchargez « %s » ci-dessous, il se mettra à jour au premier lancement.\n' "$(basename "$inst")" >> notes.md
+          fi
+
+          gh release create "v$v" "$f" derniere.json ${inst:+"$inst"} \
+            --title "$(jq -r '"Version \(.v) — \(.notes[0].titre)"' derniere.json)" \
+            --notes-file notes.md --latest
+          echo "::notice::Version $v en ligne."
+
+      - name: Retirer l'ancien projet.zip
+        if: ${{ inputs.nettoyer }}
+        run: |
+          gh release delete-asset v1.12.0 Idle-Guild-Chronicles-1.12.0-projet.zip --yes \
+            || echo "::notice::Le fichier n'était déjà plus là."
