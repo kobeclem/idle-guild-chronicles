@@ -35,8 +35,16 @@ jobs:
           [ "$f" = "Idle-Guild-Chronicles-$v.igcmaj" ] && [ -f "$f" ] || { echo "::error::Le fichier de la version $v manque."; exit 1; }
           [ "$(stat -c %s "$f")" = "$(jq -r .taille derniere.json)" ] || { echo "::error::Le fichier de la version $v est incomplet."; exit 1; }
 
+          # déjà en ligne : on ajoute seulement ce qui lui manquerait
           if gh release view "v$v" > /dev/null 2>&1; then
-            echo "::notice::La version $v est déjà en ligne, rien à faire."
+            la=$(gh release view "v$v" --json assets --jq '.assets[].name')
+            for x in "$f" derniere.json; do
+              if ! grep -qxF "$x" <<< "$la"; then
+                gh release upload "v$v" "$x"
+                echo "::notice::$x ajouté à la version $v."
+              fi
+            done
+            echo "::notice::La version $v est en ligne et complète."
             exit 0
           fi
 
