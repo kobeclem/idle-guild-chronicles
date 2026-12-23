@@ -1,9 +1,18 @@
 {
- "v": "1.20.0",
+ "v": "1.20.1",
  "date": "2026-12-23",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.20.1",
+   "date": "2026-12-23",
+   "titre": "Des coraux moins aveuglants",
+   "points": [
+    "Récifs d’Outre-Brume : les coraux n’éclairent plus comme des lanternes. Le sable et les héros se voient enfin bien. Ceux du raid Sanctuaire de la Marée noire luisent encore, en plus doux.",
+    "Modifier l’affichage : déplacer un cadre ne fait plus apparaître un second quadrillage. Une ligne s’affiche seulement quand le cadre s’aligne sur un autre ou sur le bord de l’écran."
+   ]
+  },
   {
    "v": "1.20.0",
    "date": "2026-12-23",
@@ -99,23 +108,8 @@
     "« Plus tard » referme la fenêtre ; le bouton « Mise à jour », en haut, la rouvre.",
     "Le jeu ouvert cherche une nouvelle version toutes les demi-heures, au lieu de toutes les trois heures."
    ]
-  },
-  {
-   "v": "1.13.0",
-   "date": "2026-12-23",
-   "titre": "Le jeu prend tout l’écran",
-   "points": [
-    "Le combat occupe toute la fenêtre. La vie du groupe, les compteurs, le butin et l’activité en cours se posent par-dessus, en transparence.",
-    "Les menus sont des icônes, à gauche. Chacun s’ouvre dans une fenêtre au-dessus du jeu, qui continue derrière. Le titre la déplace, le coin doré la redimensionne ; la croix, Échap ou la même touche la ferme.",
-    "Plusieurs fenêtres à la fois : le personnage à gauche, le sac à droite, et un objet se glisse de l’un à l’autre.",
-    "Grands groupes et raids : une grille montre la vie et la ressource de chaque héros. Un clic ouvre sa fiche.",
-    "À votre goût : le bouton aux quatre flèches, en haut à droite, déplace ou masque chaque cadre et règle sa transparence. Tout est retenu.",
-    "F11, ou le bouton d’à côté, retire aussi les bords de la fenêtre.",
-    "Vous préférez l’ancien affichage ? Paramètres > Affichage > Disposition > Classique. Il revient de lui-même quand la fenêtre est trop petite.",
-    "Mises à jour mieux protégées : le lanceur n’accepte que les fichiers scellés par l’auteur du jeu."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.20.0.igcmaj",
- "taille": 565696
+ "fichier": "Idle-Guild-Chronicles-1.20.1.igcmaj",
+ "taille": 565443
 }
