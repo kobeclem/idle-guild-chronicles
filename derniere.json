@@ -1,0 +1,102 @@
+{
+ "v": "1.10.1",
+ "date": "2026-12-23",
+ "coquille": "1.3.0",
+ "sauvegarde": 5,
+ "notes": [
+  {
+   "v": "1.10.1",
+   "date": "2026-12-23",
+   "titre": "Les mises à jour arrivent seules",
+   "points": [
+    "À l’ouverture, le lanceur cherche lui-même s’il existe une version plus récente, et vous la propose.",
+    "Un clic suffit pour l’installer : plus aucun fichier à télécharger vous-même.",
+    "Sans connexion, rien ne change : le lanceur s’ouvre et le jeu se lance comme avant.",
+    "Cette recherche se coupe dans les réglages du lanceur (l’engrenage)."
+   ]
+  },
+  {
+   "v": "1.10.0",
+   "date": "2026-12-23",
+   "titre": "Les talents, de haut en bas",
+   "points": [
+    "Deux arbres côte à côte : celui de la classe et celui de la spécialisation. Un point sur trois va au premier, les autres au second.",
+    "On descend palier après palier, en suivant les traits. Le niveau où s’ouvre chaque palier est écrit à gauche, et ceux du niveau 80 sont tout en bas.",
+    "Plus besoin de remonter à haut niveau : un talent n’apparaît plus jamais au-dessus de ceux que vous avez déjà pris.",
+    "Les choix entre trois talents tiennent dans une seule case. Changer d’avis ne coûte rien.",
+    "Vos héros gardent leurs points : ils ont été replacés, en commençant par les talents que vous aviez choisis.",
+    "Dégâts, soins et monstres sont réajustés aux nouveaux arbres."
+   ]
+  },
+  {
+   "v": "1.9.0",
+   "date": "2026-12-23",
+   "titre": "Le combat se lit d’un coup d’œil",
+   "points": [
+    "Grosses compétences : quand un héros en lance une, son icône s’affiche au-dessus de lui avec le temps qu’il lui reste.",
+    "Boss : les dégâts sur la durée et les affaiblissements posés par vos héros s’affichent sous sa barre de vie, avec temps restant et cumuls.",
+    "Survolez une icône pour lire ce que fait l’effet et qui l’a lancé.",
+    "En raid, le même effet posé par plusieurs héros tient dans une seule icône.",
+    "Les deux affichages se coupent dans Paramètres > Affichage."
+   ]
+  },
+  {
+   "v": "1.8.0",
+   "date": "2026-12-23",
+   "titre": "Les chiffres expliqués",
+   "points": [
+    "Fiche du héros : survolez Points de vie, Mana, Puissance, DPS ou Soins et Survie pour voir le calcul, part par part.",
+    "Compétences : maintenez Alt pour voir d’où viennent les dégâts ou les soins, et quelles statistiques les renforcent le plus.",
+    "Les descriptions donnent la vraie valeur du coup, talents et bonus compris. Elles étaient souvent trop hautes, surtout pour les soins.",
+    "DPS, soins et survie estimés : refaits d’après de vrais combats. Le chiffre change, pas la force de vos héros.",
+    "Corrigé : la maîtrise du druide Gardien donne enfin sa vie et sa puissance, celle du paladin Protection réduit enfin la magie subie."
+   ]
+  },
+  {
+   "v": "1.7.0",
+   "date": "2026-12-22",
+   "titre": "Druides métamorphes",
+   "points": [
+    "Dès que le combat commence, le druide se transforme : ours pour protéger, tréant pour soigner, fauve pour attaquer.",
+    "Chaque forme a ses mouvements : l’ours se dresse et frappe de la patte, le fauve bondit et mord, le tréant lève ses branches.",
+    "Les cheveux donnent la couleur du pelage ou du feuillage ; casque, épaulières, plastron, brassards et ceinture équipent aussi la bête.",
+    "Fiche du héros : un bouton montre sa forme. Personnages, onglet Apparence : vous pouvez garder la forme humaine."
+   ]
+  },
+  {
+   "v": "1.6.1",
+   "date": "2026-12-22",
+   "titre": "HPS et overheal réunis",
+   "points": [
+    "Un seul tableau de soins : la partie vive de la barre a servi, la partie sombre est l’overheal.",
+    "Un bouton passe des soins réels aux soins avec overheal : les chiffres et le classement suivent.",
+    "Mêmes barres et même bouton dans le tableau détaillé, les statistiques et les rapports de combat."
+   ]
+  },
+  {
+   "v": "1.6.0",
+   "date": "2026-12-22",
+   "titre": "Familiers et talents",
+   "points": [
+    "Personnages, onglet Familiers : ce que fait chaque compagnon, ses vrais chiffres, comment il vient et ce qui le renforce.",
+    "Collections, onglet Familiers : les 23 familiers du jeu, classe par classe, même sans héros de cette classe.",
+    "Les talents sont maintenant un onglet de Personnages. La touche T les ouvre toujours.",
+    "Survolez une compétence d’invocation : les attaques du familier appelé y sont décrites."
+   ]
+  },
+  {
+   "v": "1.5.1",
+   "date": "2026-12-22",
+   "titre": "L’équipement dans les compteurs",
+   "points": [
+    "Compteurs : chaque ligne venue de l’équipement montre sa pièce, ce qu’elle fait et ce qu’elle rapporte.",
+    "Vol de vie et enchaînement : la liste de ce qui les donne, et la part exacte de votre équipement.",
+    "Talents, maîtrises, familiers, potions et attaques reçues ont aussi leur infobulle.",
+    "Effets actifs sous les héros : ce qu’ils font, et la pièce ou le héros qui les donne.",
+    "Mêmes infobulles dans les rapports de combat et le simulateur."
+   ]
+  }
+ ],
+ "fichier": "Idle-Guild-Chronicles-1.10.1.igcmaj",
+ "taille": 505544
+}
