@@ -1,9 +1,18 @@
 {
- "v": "1.20.2",
+ "v": "1.20.3",
  "date": "2026-12-23",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.20.3",
+   "date": "2026-12-23",
+   "titre": "Page de guilde bien alignée",
+   "points": [
+    "Bienfaits, niveau de guilde et calendrier ont maintenant la même taille, la même largeur que le village et la même taille de texte. Plus rien ne bouge en changeant d’onglet.",
+    "Grands écrans : la place libre va au panneau du bâtiment. Les candidats de la taverne et les recherches s’y rangent sur deux colonnes."
+   ]
+  },
   {
    "v": "1.20.2",
    "date": "2026-12-23",
@@ -95,21 +104,8 @@
     "Si l’ordinateur ne suit pas, le jeu saute des images à intervalle régulier plutôt que de saccader.",
     "Paramètres > Affichage > Images par seconde : 20, 30, 60, 120, 144 ou sans limite, avec la fréquence de l’écran et la cadence mesurée en jeu."
    ]
-  },
-  {
-   "v": "1.15.0",
-   "date": "2026-12-23",
-   "titre": "Le tour des donjons et des raids",
-   "points": [
-    "« Faire le tour » : le groupe enchaîne les donjons ou les raids tout seul. Dès que l’un est fini, il part pour le suivant, même quand le jeu est fermé.",
-    "À lancer depuis Donjons, Raids, Groupes ou « Changer » de mission. Choisissez les lieux, la difficulté, par où commencer et le nombre de passages.",
-    "Difficulté automatique : la plus haute que le groupe réussit. S’il échoue, il retente une difficulté en dessous, et les clés montent avec ses réussites.",
-    "Raids : toutes les difficultés qui ont encore leur butin complet passent d’abord. Un raid vidé revient de lui-même quand son butin est de nouveau disponible.",
-    "Un groupe de dix ou vingt peut aussi faire les donjons : cinq héros partent à chaque fois, avec un protecteur et un soigneur, et tout le monde joue autant.",
-    "Pendant la partie, le cadre de droite montre où en est le tour et ce qui vient ensuite, avec « Passer au suivant »."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.20.2.igcmaj",
- "taille": 565920
+ "fichier": "Idle-Guild-Chronicles-1.20.3.igcmaj",
+ "taille": 565658
 }
