@@ -1,9 +1,22 @@
 {
- "v": "1.15.0",
+ "v": "1.16.0",
  "date": "2026-12-23",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.16.0",
+   "date": "2026-12-23",
+   "titre": "Jusqu’à 144 images par seconde",
+   "points": [
+    "Le jeu suit maintenant les écrans rapides, jusqu’à 144 images par seconde. Il faut que Windows soit réglé sur la fréquence de votre écran.",
+    "Décor et déplacements : ils avançaient par à-coups, dix fois par seconde. Ils bougent maintenant à chaque image, même sur un écran ordinaire.",
+    "Écrans rapides : deux fois plus de poses pour la marche et les attaques. Les dessins, eux, ne changent pas.",
+    "Les barres de vie et de ressource des héros glissent au lieu de sauter.",
+    "Si l’ordinateur ne suit pas, le jeu saute des images à intervalle régulier plutôt que de saccader.",
+    "Paramètres > Affichage > Images par seconde : 20, 30, 60, 120, 144 ou sans limite, avec la fréquence de l’écran et la cadence mesurée en jeu."
+   ]
+  },
   {
    "v": "1.15.0",
    "date": "2026-12-23",
@@ -92,20 +105,8 @@
     "Vos héros gardent leurs points : ils ont été replacés, en commençant par les talents que vous aviez choisis.",
     "Dégâts, soins et monstres sont réajustés aux nouveaux arbres."
    ]
-  },
-  {
-   "v": "1.9.0",
-   "date": "2026-12-23",
-   "titre": "Le combat se lit d’un coup d’œil",
-   "points": [
-    "Grosses compétences : quand un héros en lance une, son icône s’affiche au-dessus de lui avec le temps qu’il lui reste.",
-    "Boss : les dégâts sur la durée et les affaiblissements posés par vos héros s’affichent sous sa barre de vie, avec temps restant et cumuls.",
-    "Survolez une icône pour lire ce que fait l’effet et qui l’a lancé.",
-    "En raid, le même effet posé par plusieurs héros tient dans une seule icône.",
-    "Les deux affichages se coupent dans Paramètres > Affichage."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.15.0.igcmaj",
- "taille": 541075
+ "fichier": "Idle-Guild-Chronicles-1.16.0.igcmaj",
+ "taille": 542464
 }
