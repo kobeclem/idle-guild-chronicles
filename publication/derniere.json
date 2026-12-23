@@ -1,9 +1,22 @@
 {
- "v": "1.17.0",
+ "v": "1.18.0",
  "date": "2026-12-23",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.18.0",
+   "date": "2026-12-23",
+   "titre": "Le colosse d’os",
+   "points": [
+    "Nécromancien de sang (protecteur) : au combat, les ossements se referment sur lui et il devient un colosse d’os cornu, un cœur de sang entre les côtes et une faux à la place du bras.",
+    "Il frappe, rugit, encaisse et marche avec ses propres mouvements, et reprend forme humaine au repos.",
+    "Son équipement se voit sur le colosse : casque, épaulières, plastron, brassards et ceinture. La couleur des cheveux donne celle des os et du sang.",
+    "Pour le voir : Personnages > Statistiques, bouton « Colosse d’os ». Cliquez sur lui, il attaque.",
+    "Vous préférez le voir en humain ? Personnages > Apparence > Se transformer au combat.",
+    "C’est une affaire d’apparence : ses points de vie, ses dégâts et ses soins ne changent pas."
+   ]
+  },
   {
    "v": "1.17.0",
    "date": "2026-12-23",
@@ -96,19 +109,8 @@
     "Changer de spécialisation oublie les anciennes priorités de statistiques, qui ne valaient plus rien.",
     "Les chiffres 6 et 9 sont redessinés : on ne confond plus un 6 et un 8."
    ]
-  },
-  {
-   "v": "1.10.1",
-   "date": "2026-12-23",
-   "titre": "Les mises à jour arrivent seules",
-   "points": [
-    "À l’ouverture, le lanceur cherche lui-même s’il existe une version plus récente, et vous la propose.",
-    "Un clic suffit pour l’installer : plus aucun fichier à télécharger vous-même.",
-    "Sans connexion, rien ne change : le lanceur s’ouvre et le jeu se lance comme avant.",
-    "Cette recherche se coupe dans les réglages du lanceur (l’engrenage)."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.17.0.igcmaj",
- "taille": 548415
+ "fichier": "Idle-Guild-Chronicles-1.18.0.igcmaj",
+ "taille": 551632
 }
