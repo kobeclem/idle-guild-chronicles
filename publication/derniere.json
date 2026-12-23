@@ -1,9 +1,24 @@
 {
- "v": "1.18.0",
+ "v": "1.19.0",
  "date": "2026-12-23",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.19.0",
+   "date": "2026-12-23",
+   "titre": "Des groupes qui vont ensemble",
+   "points": [
+    "Groupes > « Groupes automatiques » : le jeu répartit vos héros selon les rôles, la puissance de chacun et leurs synergies.",
+    "Donjons : autant de groupes de cinq que possible, avec un protecteur et un soigneur dans chacun. De force égale, ou le meilleur d’abord.",
+    "Raids à 10 ou à 20 : deux protecteurs, des soigneurs en nombre adapté, puis des combattants qui se renforcent. Les héros restants peuvent former des groupes de donjon.",
+    "Deux bénédictions identiques ne comptent qu’une fois : le calcul cherche des effets qui s’ajoutent vraiment.",
+    "Vous voyez les équipes avant d’accepter : qui rejoint qui, ce que chacun apporte, et les rôles qui manquent.",
+    "Les missions et les tours repartent ensuite tout seuls, et « Revenir aux groupes d’avant » remet tout en place.",
+    "Chaque groupe affiche ses synergies. S’il est incomplet, « Compléter » lui ajoute les héros libres qui lui vont le mieux.",
+    "Il manque un protecteur ou un soigneur ? Le jeu propose le héros à changer de spécialisation."
+   ]
+  },
   {
    "v": "1.18.0",
    "date": "2026-12-23",
@@ -95,22 +110,8 @@
     "« Où farmer ? » : pour un héros ou toute la guilde, les endroits où l’on gagne le plus, avec la chance d’y trouver mieux et le gain moyen. À ouvrir depuis Donjons, Raids ou la fiche d’un héros.",
     "Emplacement par emplacement : cliquez une pièce portée, puis « Où trouver mieux ? »."
    ]
-  },
-  {
-   "v": "1.11.0",
-   "date": "2026-12-23",
-   "titre": "Toute la guilde équipée d’un coup",
-   "points": [
-    "Personnages > « Tout optimiser » : les priorités de statistiques de chaque héros sont mesurées à nouveau en combat simulé, puis chacun reçoit la meilleure tenue possible.",
-    "Le sac est partagé : une pièce va à celui qui y gagne le plus, avec un avantage au tank puis au soigneur. Rien n’est pris à un héros que vous n’avez pas choisi.",
-    "Le calcul se fait pendant que vous jouez. À la fin, le gain de chacun est affiché, et tout peut être annulé.",
-    "« Équiper au mieux » essaie lui aussi les pièces en combat simulé, au lieu de se fier à une estimation.",
-    "Les ensembles et les effets légendaires sont comptés à leur vraie valeur : les estimations de certains héros changent un peu.",
-    "Changer de spécialisation oublie les anciennes priorités de statistiques, qui ne valaient plus rien.",
-    "Les chiffres 6 et 9 sont redessinés : on ne confond plus un 6 et un 8."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.18.0.igcmaj",
- "taille": 551632
+ "fichier": "Idle-Guild-Chronicles-1.19.0.igcmaj",
+ "taille": 558266
 }
