@@ -1,9 +1,39 @@
 {
- "v": "1.29.0",
+ "v": "1.30.0",
  "date": "2026-12-24",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.30.0",
+   "date": "2026-12-24",
+   "titre": "Dix étapes par région, et les cartes d’expérience et d’or en vrai",
+   "points": [
+    "Chaque région compte maintenant dix étapes, de plus en plus dures et de mieux en mieux payées, puis son boss. Le battre rallume le fanal et ouvre la région suivante.",
+    "Un gardien ferme chaque étape et laisse toujours un objet, rare ou mieux à la dixième. Les gardiens battus du premier coup rendent les suivants plus forts.",
+    "Battu, le groupe s’équipe une étape plus bas puis réessaie tout seul, et chaque défaite affaiblit un peu le gardien.",
+    "Le chemin des dix étapes se lit dans le cadre de la mission et sur la carte : étape en cours, gardien qui attend, défaites et meilleur essai.",
+    "L’aventure dure plus longtemps : environ 215 heures jusqu’au niveau 80, contre 200 avant.",
+    "Vos régions rallumées le restent. Celle en cours garde son avancée, convertie en étapes.",
+    "Le mode Périlleux s’ouvre une fois le fanal de la région rallumé.",
+    "Cartes d’expérience et d’or : quand un groupe y part, l’écran le suit et montre la carte et son combat, puis revient avec lui. À couper d’une case sur la fiche de la carte.",
+    "Sur la carte du monde, un groupe parti là-bas se voit à cet endroit, avec son combat en direct et un bouton « Voir le combat ». Plus de héros à deux endroits à la fois."
+   ],
+   "en": {
+    "titre": "Ten stages per region, and experience and gold maps you can really see",
+    "points": [
+     "Every region now has ten stages, harder and better paid each time, then its boss. Beating it relights the beacon and opens the next region.",
+     "A guardian closes each stage and always drops an item, rare or better at the tenth. Guardians beaten on the first try make the next ones stronger.",
+     "When defeated, the group gears up one stage lower and tries again by itself, and every defeat weakens the guardian a little.",
+     "The path of ten stages can be read in the mission frame and on the map: current stage, waiting guardian, defeats and best attempt.",
+     "The adventure lasts longer: about 215 hours to level 80, up from 200.",
+     "Beacons you have relit stay lit. The region in progress keeps its progress, converted into stages.",
+     "Perilous mode opens once the region's beacon is relit.",
+     "Experience and gold maps: when a group leaves for one, the screen follows it, shows the map and its fight, then comes back with it. A checkbox on the map's panel turns this off.",
+     "On the world map, a group that went there is shown in that place, with its fight live and a “Watch the fight” button. No more heroes in two places at once."
+    ]
+   }
+  },
   {
    "v": "1.29.0",
    "date": "2026-12-24",
@@ -171,27 +201,8 @@
    "points": [
     "Inventaire : après un passage par la boutique, le sac paraissait vide, comme si aucun objet ne correspondait aux filtres. C’est corrigé. Rien n’a été perdu : vos objets étaient toujours là."
    ]
-  },
-  {
-   "v": "1.24.0",
-   "date": "2026-12-24",
-   "titre": "Nouveaux costumes et apparences d’armes",
-   "points": [
-    "Boutique : nouvelle catégorie « Armes », avec huit apparences qui habillent toutes les armes du jeu, de la dague au bâton, ainsi que les boucliers et les objets de main gauche. L’arme garde son type et ses statistiques, seul son dessin change.",
-    "Deux de ces apparences, Ronces et roses et Vieux os, s’échangent contre 200 lueurs, gagnées en jouant. Les six autres arriveront avec la sortie du jeu sur Steam : Sucre d’orge, Éclat de glacier, Brasier, Rouages, Nuit étoilée et Prise du jour.",
-    "Huit nouveaux costumes complets : Lame sans maître, Capitaine noyé, Matou du Fanal, Phénix, Automate à ressort, Croque-mort, Grenouille de pluie et Seigneur des cendres.",
-    "Tout s’essaie déjà sur vos héros, au repos, en marche ou en plein coup. Rien n’est en vente pour l’instant.",
-    "La fenêtre de la boutique est resserrée : on voit beaucoup plus d’articles d’un coup, sans défiler sur un grand écran."
-   ],
-   "en": {
-    "titre": "New costumes and weapon appearances",
-    "points": [
-     "Shop: new “Weapons” category, with eight appearances that dress every weapon in the game.",
-     "Eight new full costumes, from the Beacon Tomcat to the Lord of Ashes. Everything can be tried on your heroes. Nothing is on sale for now."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.29.0.igcmaj",
- "taille": 746425
+ "fichier": "Beaconwardens-1.30.0.igcmaj",
+ "taille": 751778
 }
