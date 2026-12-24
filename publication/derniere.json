@@ -7,8 +7,9 @@
   {
    "v": "1.29.0",
    "date": "2026-12-24",
-   "titre": "Le jeu en anglais, et vos autres compagnies en direct",
+   "titre": "Le jeu devient Beaconwardens, et parle anglais",
    "points": [
+    "Idle Guild Chronicles s’appelle maintenant Beaconwardens. Rien d’autre ne change : votre partie et vos mises à jour continuent comme avant.",
     "Le jeu est entièrement traduit en anglais : menus, compétences, talents, objets, monstres, tutoriel, rapports de combat et lanceur.",
     "La langue se choisit sur l’écran titre, dans Paramètres › Jeu › Langue, ou dans les réglages du lanceur. Une partie en cours reste en français tant que vous ne changez rien.",
     "Changer de langue ne touche pas à votre partie : vos objets et vos titres changent de nom et retrouvent l’ancien au retour. Les noms que vous avez choisis ne bougent pas.",
@@ -18,8 +19,9 @@
     "Application Windows : « Tout effacer » (Paramètres › Sauvegardes) relance bien le jeu."
    ],
    "en": {
-    "titre": "The game in English, and your other companies live",
+    "titre": "The game becomes Beaconwardens, and speaks English",
     "points": [
+     "Idle Guild Chronicles is now called Beaconwardens. Nothing else changes: your game and your updates carry on as before.",
      "The whole game is now in English: menus, abilities, talents, items, monsters, tutorial, combat reports and launcher.",
      "Pick the language on the title screen, in Settings › Game › Language, or in the launcher settings. An existing game stays in French until you change it.",
      "Changing the language does not affect your game: your items and titles are renamed, and get their old names back if you return. Names you chose never change.",
@@ -190,6 +192,6 @@
    }
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.29.0.igcmaj",
- "taille": 746023
+ "fichier": "Beaconwardens-1.29.0.igcmaj",
+ "taille": 746425
 }

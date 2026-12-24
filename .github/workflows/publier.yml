@@ -32,7 +32,7 @@ jobs:
           v=$(jq -r .v derniere.json)
           f=$(jq -r .fichier derniere.json)
           [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Numéro de version illisible."; exit 1; }
-          [ "$f" = "Idle-Guild-Chronicles-$v.igcmaj" ] && [ -f "$f" ] || { echo "::error::Le fichier de la version $v manque."; exit 1; }
+          [[ "$f" =~ ^[A-Za-z0-9-]+-$v\.igcmaj$ ]] && [ -f "$f" ] || { echo "::error::Le fichier de la version $v manque."; exit 1; }
           [ "$(stat -c %s "$f")" = "$(jq -r .taille derniere.json)" ] || { echo "::error::Le fichier de la version $v est incomplet."; exit 1; }
 
           # déjà en ligne : on ajoute seulement ce qui lui manquerait
@@ -48,14 +48,22 @@ jobs:
             exit 0
           fi
 
-          # l'installateur est trop lourd pour le dépôt : on reprend le plus récent déjà publié, il se met à jour tout seul
+          # l'installateur dépasse la taille permise pour un fichier du dépôt : il y est rangé en morceaux, recollés et contrôlés ici.
+          # Sans morceaux, on reprend le plus récent déjà publié. Dans les deux cas, il se met à jour tout seul.
           inst=""
-          for t in $(gh release list --limit 30 --exclude-drafts --json tagName --jq '.[].tagName'); do
-            if gh release download "$t" --pattern '*-installation.exe' --dir installateur 2> /dev/null; then
-              inst=$(ls installateur/*-installation.exe | head -n 1)
-              break
-            fi
-          done
+          if [ -f ../installateur/nom.txt ]; then
+            mkdir -p installateur
+            inst="installateur/$(cat ../installateur/nom.txt)"
+            cat ../installateur/morceau.* > "$inst"
+            [ "$(sha256sum "$inst" | cut -d ' ' -f 1)" = "$(cat ../installateur/sha256.txt)" ] || { echo "::error::L'installateur est incomplet."; exit 1; }
+          else
+            for t in $(gh release list --limit 30 --exclude-drafts --json tagName --jq '.[].tagName'); do
+              if gh release download "$t" --pattern '*-installation.exe' --dir installateur 2> /dev/null; then
+                inst=$(ls installateur/*-installation.exe | head -n 1)
+                break
+              fi
+            done
+          fi
 
           jq -r '.notes[0].points[] | "- " + .' derniere.json > notes.md
           printf '\nDéjà joueur : la mise à jour est proposée dans le jeu, ou à son ouverture.\n' >> notes.md
