@@ -1,9 +1,24 @@
 {
- "v": "1.25.1",
+ "v": "1.26.0",
  "date": "2026-12-24",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.26.0",
+   "date": "2026-12-24",
+   "titre": "De vrais ensembles de classe",
+   "points": [
+    "Trente ensembles de classe, trois par classe : un dans les donjons, un dans les raids 1 et 2, un dans les raids 3 et 4. Cinq pièces chacun : tête, épaules, torse, gants et jambes.",
+    "Leurs bonus à deux et à quatre pièces dépendent de la spécialisation active : un voleur Assassinat, Combat ou Ombre ne tire pas la même chose des mêmes pièces. Changer de spécialisation change aussitôt les bonus.",
+    "La caractéristique principale des pièces suit aussi la spécialisation : un druide garde son ensemble en passant de Sauvagerie à Restauration.",
+    "Cent quatre-vingts bonus en tout, chacun réglé en combat pour que tous les ensembles d’un même rang se valent.",
+    "Chaque ensemble a sa propre silhouette, visible en combat, sur les portraits et sur les icônes, de plus en plus imposante avec le rang.",
+    "L’infobulle d’une pièce montre le bonus de la spécialisation active, et avec Alt celui des deux autres. Collections > Ensembles présente les trente tenues, portées par votre héros.",
+    "Les pièces d’ensemble tombent dès les donjons normaux, et l’Intendant des sceaux en vend deux à chaque arrivage. Les anciens ensembles, liés au type d’armure, ne tombent plus, mais ceux que vous avez gardent leurs bonus.",
+    "Groupes : la colonne de gauche montre d’abord les héros disponibles, rangés par rôle, avec un filtre ; elle reste visible quand on descend. Cliquer sur une place vide propose les héros disponibles, à ajouter d’un clic."
+   ]
+  },
   {
    "v": "1.25.1",
    "date": "2026-12-24",
@@ -93,21 +108,8 @@
     "Un familier qui arrive affiche son nom au-dessus de son maître.",
     "Personnages > Compétences : une rubrique « Compagnons et invocations » dit pour chaque créature d’où elle vient, combien il y en a et pour combien de temps. Les infobulles des talents montrent aussi la créature qu’ils ajoutent."
    ]
-  },
-  {
-   "v": "1.21.0",
-   "date": "2026-12-23",
-   "titre": "Équilibrage des classes et désenchantement",
-   "points": [
-    "Protecteurs : les quatre se valent enfin au niveau 80. L’armure, la parade et le bouclier ne servaient presque à rien contre les boss de feu, d’ombre ou d’un autre élément, soit plus d’un boss sur deux. Ils arrêtent maintenant leurs coups portés de près. Ces boss frappent 15 % plus fort en échange. Le guerrier protection y gagne le plus.",
-    "Soutiens : Malédiction et Amélioration donnent un peu moins de bonus au groupe. Ils restent les plus utiles à une équipe, sans être obligatoires.",
-    "Meutes : Ombre (prêtre), Affliction, Démonologie, Destruction, Élémentaire et Survie font bien plus de dégâts contre plusieurs ennemis. Ombre (voleur), Combat, Vindicte et Précision un peu moins.",
-    "Début de partie : Maîtrise des bêtes, Invocation, Ombre et Assassinat (voleur) sont plus forts à bas niveau. Arcanes et Discipline y sont un peu moins forts.",
-    "Automatisation d’un groupe : « Désenchanter les objets » va maintenant jusqu’à « Épique et moins » et « Légendaire et moins ». Un objet épique ou légendaire qui améliorerait un de vos héros est toujours gardé, même s’il est dans un autre groupe. Un nouvel interrupteur ajoute les objets uniques et d’ensemble.",
-    "Sac de la guilde : « Épique et moins » et « Légendaire et moins » dans la sélection multiple. La confirmation compte les objets précieux et prévient si l’un d’eux améliorerait un héros."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.25.1.igcmaj",
- "taille": 602986
+ "fichier": "Idle-Guild-Chronicles-1.26.0.igcmaj",
+ "taille": 613354
 }
