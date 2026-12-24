@@ -1,9 +1,23 @@
 {
- "v": "1.25.0",
+ "v": "1.25.1",
  "date": "2026-12-24",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.25.1",
+   "date": "2026-12-24",
+   "titre": "Les classes trop faibles remontent",
+   "points": [
+    "Dégâts rééquilibrés pour les vingt et une spécialisations qui frappent, mesurés du niveau 5 au niveau 80, sur un boss et en exploration. En exploration, à équipement égal, la plus faible faisait 45 % de la moyenne et la plus forte 151 % ; elles tiennent maintenant toutes entre 85 et 105 %.",
+    "Les plus renforcées contre les meutes : Affliction, Malédiction, Destruction, Sauvagerie, Assassinat, Feu, Survie et Maîtrise des bêtes. Combat, Arcanes, Givre et Démonologie, qui dominaient en meute, sont ramenées dans le rang.",
+    "Poisons, saignements et malédictions ne sont plus gaspillés sur un ennemi qui va tomber : le héros frappe directement à la place. La condition « Temps à vivre de la cible » est aussi disponible dans vos propres priorités.",
+    "Dix spécialisations apprennent leur attaque de zone plus tôt, entre les niveaux 6 et 9.",
+    "Les groupes tuant plus vite, chaque niveau demande environ 20 % d’expérience en plus : l’aventure garde ses 200 heures environ. Vos niveaux et votre expérience sont conservés.",
+    "Le détail d’une compétence de zone (touche Alt) donne le vrai coefficient appliqué à chaque cible en meute.",
+    "Caserne : 25 héros au niveau maximum au lieu de 24, soit cinq groupes complets. Les trois derniers niveaux donnent 15, 20 puis 25 places."
+   ]
+  },
   {
    "v": "1.25.0",
    "date": "2026-12-24",
@@ -92,17 +106,8 @@
     "Automatisation d’un groupe : « Désenchanter les objets » va maintenant jusqu’à « Épique et moins » et « Légendaire et moins ». Un objet épique ou légendaire qui améliorerait un de vos héros est toujours gardé, même s’il est dans un autre groupe. Un nouvel interrupteur ajoute les objets uniques et d’ensemble.",
     "Sac de la guilde : « Épique et moins » et « Légendaire et moins » dans la sélection multiple. La confirmation compte les objets précieux et prévient si l’un d’eux améliorerait un héros."
    ]
-  },
-  {
-   "v": "1.20.3",
-   "date": "2026-12-23",
-   "titre": "Page de guilde bien alignée",
-   "points": [
-    "Bienfaits, niveau de guilde et calendrier ont maintenant la même taille, la même largeur que le village et la même taille de texte. Plus rien ne bouge en changeant d’onglet.",
-    "Grands écrans : la place libre va au panneau du bâtiment. Les candidats de la taverne et les recherches s’y rangent sur deux colonnes."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.25.0.igcmaj",
- "taille": 600396
+ "fichier": "Idle-Guild-Chronicles-1.25.1.igcmaj",
+ "taille": 602986
 }
