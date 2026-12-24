@@ -1,9 +1,26 @@
 {
- "v": "1.27.0",
+ "v": "1.28.0",
  "date": "2026-12-24",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.28.0",
+   "date": "2026-12-24",
+   "titre": "Cartes d’expérience et d’or, conseils de gemmes",
+   "points": [
+    "Deux nouvelles cartes qui n’ouvrent pas tout le temps, dès le niveau 10 : la Clairière des Échos pour l’expérience, l’Antre aux Coffres pour l’or. Chacune ouvre une heure toutes les cinq heures, l’une puis l’autre.",
+    "La Clairière donne plus de deux fois l’expérience d’une région, l’Antre quatre à cinq fois son or. Ni l’une ni l’autre ne laisse d’objets : elles complètent les donjons, elles ne les remplacent pas.",
+    "Les vagues y sont de plus en plus dures et de mieux en mieux payées. Une défaite fait reculer de trois vagues, et chaque visite repart de la moitié de votre record. Un élixir toutes les cinq vagues de record.",
+    "Un compte à rebours en haut de l’écran annonce l’ouverture ; un clic mène à la carte. Cochez un groupe et il y va tout seul, même jeu fermé, puis reprend sa mission.",
+    "Deux décors et quatorze monstres nouveaux, dont des coffres qui mordent.",
+    "Fiche d’un héros, bouton « Gemmes et enchantements » : la meilleure gemme et le bon enchantement pour sa spécialisation, pièce par pièce, avec le gain en pour cent.",
+    "« Tout poser » sertit et enchante d’un clic avec ce que vous avez ; « Fabriquer et tout poser » fabrique aussi ce qui vaut mieux. « Tout optimiser » peut le faire pour tous vos héros.",
+    "Artisanat : les gemmes et les enchantements sont rangés du meilleur au moins utile pour le héros qui porte la pièce, et une étoile marque les recettes qui servent à vos héros.",
+    "Le classement vient de vrais combats simulés pour chacune des trente spécialisations. Il tient compte des talents et de l’équipement, et change avec eux.",
+    "Petites fenêtres : les boutons du haut à droite ne sortent plus de l’écran."
+   ]
+  },
   {
    "v": "1.27.0",
    "date": "2026-12-24",
@@ -100,21 +117,8 @@
     "Cabine d’essayage : tout s’essaie sur chacun de vos héros, au repos, en marche ou en plein coup. Personnages > Apparence permet aussi de changer ce qu’il porte.",
     "Absence : un boss de région en cours à certains moments pouvait encore être compté plusieurs fois. C’est corrigé."
    ]
-  },
-  {
-   "v": "1.22.0",
-   "date": "2026-12-24",
-   "titre": "Exploration périlleuse et boss de région",
-   "points": [
-    "Carte : chaque région, sauf la première, a maintenant deux modes au choix. En « Périlleux », les monstres sont bien plus forts et chaque région a ses propres pouvoirs. En échange : plus d’expérience, d’or et de matériaux, des objets de 6 niveaux plus haut et bien plus souvent épiques. Après trois défaites d’affilée, le groupe revient tout seul à l’exploration normale.",
-    "Chaque boss de région vaincu en Périlleux donne une grosse récompense à réclamer et une marque ✦ sur la carte. Trois nouveaux hauts faits, et le titre « l’Intrépide ».",
-    "Les boss de région demandent un vrai groupe : trois héros pour le deuxième, puis cinq, avec un tank et un soigneur. La carte dit ce qui manque à votre groupe, et l’annonce d’une défaite aussi.",
-    "Tanks : leurs dégâts baissent, surtout contre les groupes d’ennemis, où le guerrier passait devant la plupart des combattants. Ils font maintenant environ la moitié des dégâts d’un combattant. Leur résistance ne change pas, et ils gardent toujours les ennemis sur eux.",
-    "Pendant une absence, chaque boss de région était compté plusieurs fois, et trop peu de monstres l’étaient. Le bilan correspond maintenant à ce que le groupe aurait vraiment fait.",
-    "« Où farmer ? » et la table de butin des régions tiennent compte du mode Périlleux."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.27.0.igcmaj",
- "taille": 633564
+ "fichier": "Idle-Guild-Chronicles-1.28.0.igcmaj",
+ "taille": 644701
 }
