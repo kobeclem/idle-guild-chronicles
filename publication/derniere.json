@@ -1,9 +1,17 @@
 {
- "v": "1.24.0",
+ "v": "1.24.1",
  "date": "2026-12-24",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.24.1",
+   "date": "2026-12-24",
+   "titre": "L’inventaire ne se vide plus",
+   "points": [
+    "Inventaire : après un passage par la boutique, le sac paraissait vide, comme si aucun objet ne correspondait aux filtres. C’est corrigé. Rien n’a été perdu : vos objets étaient toujours là."
+   ]
+  },
   {
    "v": "1.24.0",
    "date": "2026-12-24",
@@ -87,17 +95,8 @@
     "Taverne : une ligne par candidat, avec son rôle, sa personnalité, le bonus qu’elle donne et son prix. Tous se voient d’un coup d’œil.",
     "Bibliothèque : une ligne par recherche, elle aussi."
    ]
-  },
-  {
-   "v": "1.20.1",
-   "date": "2026-12-23",
-   "titre": "Des coraux moins aveuglants",
-   "points": [
-    "Récifs d’Outre-Brume : les coraux n’éclairent plus comme des lanternes. Le sable et les héros se voient enfin bien. Ceux du raid Sanctuaire de la Marée noire luisent encore, en plus doux.",
-    "Modifier l’affichage : déplacer un cadre ne fait plus apparaître un second quadrillage. Une ligne s’affiche seulement quand le cadre s’aligne sur un autre ou sur le bord de l’écran."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.24.0.igcmaj",
- "taille": 594757
+ "fichier": "Idle-Guild-Chronicles-1.24.1.igcmaj",
+ "taille": 594453
 }
