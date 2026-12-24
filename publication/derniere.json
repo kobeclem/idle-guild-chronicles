@@ -1,9 +1,23 @@
 {
- "v": "1.22.0",
+ "v": "1.23.0",
  "date": "2026-12-24",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.23.0",
+   "date": "2026-12-24",
+   "titre": "La boutique et le passe de saison",
+   "points": [
+    "Nouvelle fenêtre « Boutique et passe de saison » (touche B). Elle ne change que l’apparence : aucun article ne donne de puissance, d’expérience ni d’objet. Rien n’est en vente pour l’instant.",
+    "Passe de saison « La Veillée des lanternes » : trente niveaux, qui avancent avec tout ce que font vos groupes, même pendant votre absence. Pas de date de fin. La première ligne est pour tout le monde ; la seconde arrivera avec la sortie du jeu sur Steam et s’essaie déjà.",
+    "Douze costumes complets, portés par-dessus l’équipement : Porteur de lanterne, Messager corbeau, Chapeau de Clairsève, Roi des courges, Dragonnet… Votre vraie tenue ne change pas.",
+    "Huit auras animées autour des héros, six robes de familier, sept cadres de portrait et trois titres.",
+    "Les lueurs, gagnées avec les niveaux du passe, s’échangent contre onze articles du catalogue. Elles ne se vendent pas.",
+    "Cabine d’essayage : tout s’essaie sur chacun de vos héros, au repos, en marche ou en plein coup. Personnages > Apparence permet aussi de changer ce qu’il porte.",
+    "Absence : un boss de région en cours à certains moments pouvait encore être compté plusieurs fois. C’est corrigé."
+   ]
+  },
   {
    "v": "1.22.0",
    "date": "2026-12-24",
@@ -86,23 +100,8 @@
     "Niveau de guilde : sept nouveaux bonus permanents, du niveau 20 au niveau 50.",
     "Les infobulles de la barre du haut ne disparaissent plus quand la souris bouge."
    ]
-  },
-  {
-   "v": "1.19.0",
-   "date": "2026-12-23",
-   "titre": "Des groupes qui vont ensemble",
-   "points": [
-    "Groupes > « Groupes automatiques » : le jeu répartit vos héros selon les rôles, la puissance de chacun et leurs synergies.",
-    "Donjons : autant de groupes de cinq que possible, avec un protecteur et un soigneur dans chacun. De force égale, ou le meilleur d’abord.",
-    "Raids à 10 ou à 20 : deux protecteurs, des soigneurs en nombre adapté, puis des combattants qui se renforcent. Les héros restants peuvent former des groupes de donjon.",
-    "Deux bénédictions identiques ne comptent qu’une fois : le calcul cherche des effets qui s’ajoutent vraiment.",
-    "Vous voyez les équipes avant d’accepter : qui rejoint qui, ce que chacun apporte, et les rôles qui manquent.",
-    "Les missions et les tours repartent ensuite tout seuls, et « Revenir aux groupes d’avant » remet tout en place.",
-    "Chaque groupe affiche ses synergies. S’il est incomplet, « Compléter » lui ajoute les héros libres qui lui vont le mieux.",
-    "Il manque un protecteur ou un soigneur ? Le jeu propose le héros à changer de spécialisation."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.22.0.igcmaj",
- "taille": 571468
+ "fichier": "Idle-Guild-Chronicles-1.23.0.igcmaj",
+ "taille": 584911
 }
