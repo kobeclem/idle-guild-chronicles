@@ -1,9 +1,35 @@
 {
- "v": "1.28.0",
+ "v": "1.29.0",
  "date": "2026-12-24",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.29.0",
+   "date": "2026-12-24",
+   "titre": "Le jeu en anglais, et vos autres compagnies en direct",
+   "points": [
+    "Le jeu est entièrement traduit en anglais : menus, compétences, talents, objets, monstres, tutoriel, rapports de combat et lanceur.",
+    "La langue se choisit sur l’écran titre, dans Paramètres › Jeu › Langue, ou dans les réglages du lanceur. Une partie en cours reste en français tant que vous ne changez rien.",
+    "Changer de langue ne touche pas à votre partie : vos objets et vos titres changent de nom et retrouvent l’ancien au retour. Les noms que vous avez choisis ne bougent pas.",
+    "Nouveau cadre « Autres compagnies » : le combat de chaque autre groupe en direct, la vie de ses héros, son boss et son avancée. Un clic l’affiche au premier plan.",
+    "Deux boutons dans ce cadre : l’un pour voir ou cacher le direct, l’autre pour choisir entre images et lignes. Il se déplace et se règle comme les autres.",
+    "Dégâts et soins par seconde abrégés à partir de mille : 1,2k, 48,6k, 1,25M. De même pour les dégâts affichés pendant le combat. Les infobulles gardent le chiffre exact.",
+    "Application Windows : « Tout effacer » (Paramètres › Sauvegardes) relance bien le jeu."
+   ],
+   "en": {
+    "titre": "The game in English, and your other companies live",
+    "points": [
+     "The whole game is now in English: menus, abilities, talents, items, monsters, tutorial, combat reports and launcher.",
+     "Pick the language on the title screen, in Settings › Game › Language, or in the launcher settings. An existing game stays in French until you change it.",
+     "Changing the language does not affect your game: your items and titles are renamed, and get their old names back if you return. Names you chose never change.",
+     "New “Other companies” frame: every other group's fight live, its heroes' health, its boss and its progress. One click brings it to the front.",
+     "Two buttons in that frame: one to show or hide the live view, the other to choose between pictures and lines. It moves and resizes like the others.",
+     "Damage and healing per second are shortened from one thousand: 1.2k, 48.6k, 1.25M. So are the damage numbers shown during combat. Tooltips keep the exact figure.",
+     "Windows app: “Erase everything” (Settings › Saves) now restarts the game properly."
+    ]
+   }
+  },
   {
    "v": "1.28.0",
    "date": "2026-12-24",
@@ -19,7 +45,22 @@
     "Artisanat : les gemmes et les enchantements sont rangés du meilleur au moins utile pour le héros qui porte la pièce, et une étoile marque les recettes qui servent à vos héros.",
     "Le classement vient de vrais combats simulés pour chacune des trente spécialisations. Il tient compte des talents et de l’équipement, et change avec eux.",
     "Petites fenêtres : les boutons du haut à droite ne sortent plus de l’écran."
-   ]
+   ],
+   "en": {
+    "titre": "Experience and gold maps, gem advice",
+    "points": [
+     "Two new maps that are not always open, from level 10: the Glade of Echoes for experience, the Den of Chests for gold. Each opens one hour every five hours, one after the other.",
+     "The Glade gives more than twice a region's experience, the Den four to five times its gold. Neither drops items: they complement dungeons, they do not replace them.",
+     "Waves there keep getting harder and pay better and better. A defeat sets you back three waves, and each visit starts from half your record. One elixir every five waves of record.",
+     "A countdown at the top of the screen announces the opening; one click takes you to the map. Check a group and it goes there on its own, even with the game closed, then resumes its mission.",
+     "Two new backgrounds and fourteen new monsters, including chests that bite.",
+     "Hero sheet, “Gems and enchantments” button: the best gem and the right enchantment for their specialization, piece by piece, with the gain as a percentage.",
+     "“Place all” sockets and enchants in one click with what you have; “Craft and place all” also crafts whatever is better. “Optimize all” can do it for all your heroes.",
+     "Crafting: gems and enchantments are sorted from best to least useful for the hero wearing the piece, and a star marks the recipes that serve your heroes.",
+     "The ranking comes from real simulated fights for each of the thirty specializations. It takes talents and gear into account, and changes with them.",
+     "Small windows: the top-right buttons no longer run off the screen."
+    ]
+   }
   },
   {
    "v": "1.27.0",
@@ -36,7 +77,17 @@
     "Guilde et Artisanat : la fiche d’un bâtiment ou d’un métier dit ce qu’il change vraiment, et quand s’en occuper.",
     "Partie en cours : ce que vous avez déjà fait est coché tout seul, sans rien vous imposer. « Relire depuis le début », dans le Carnet, remet toutes les leçons.",
     "Les marchands renouvellent leur étalage dès que l’un d’eux s’ouvre à vous, aux niveaux 10 et 60, sans attendre l’heure. La liste de ce qu’ouvre chaque niveau de guilde est corrigée."
-   ]
+   ],
+   "en": {
+    "titre": "A real tutorial: the Beacon Guidebook",
+    "points": [
+     "The Beacon Guidebook guides a new game step by step: about fifty steps in eight chapters, from the first fight to prestige. Each one says what to do and what it is for, and gives a reward.",
+     "A golden marker surrounds what you need to click: the right icon, the right tab, the right button.",
+     "A step you cannot do yet blocks nothing: it says what is missing and lets the next one through.",
+     "The “To do” frame has been redone: the current step at the top, then the most useful suggestions, with the reason on hover.",
+     "“What is it for?” tab: buildings, professions, gear, abilities and every screen, explained simply. The “?” button of each window opens its explanation."
+    ]
+   }
   },
   {
    "v": "1.26.0",
@@ -51,7 +102,16 @@
     "L’infobulle d’une pièce montre le bonus de la spécialisation active, et avec Alt celui des deux autres. Collections > Ensembles présente les trente tenues, portées par votre héros.",
     "Les pièces d’ensemble tombent dès les donjons normaux, et l’Intendant des sceaux en vend deux à chaque arrivage. Les anciens ensembles, liés au type d’armure, ne tombent plus, mais ceux que vous avez gardent leurs bonus.",
     "Groupes : la colonne de gauche montre d’abord les héros disponibles, rangés par rôle, avec un filtre ; elle reste visible quand on descend. Cliquer sur une place vide propose les héros disponibles, à ajouter d’un clic."
-   ]
+   ],
+   "en": {
+    "titre": "Real class sets",
+    "points": [
+     "Thirty class sets, three per class: one in dungeons, one in raids 1 and 2, one in raids 3 and 4. Five pieces each.",
+     "Their two- and four-piece bonuses depend on the active specialization: changing specialization changes them at once.",
+     "Each set has its own silhouette, visible in combat, on portraits and on icons.",
+     "Groups: the left column shows available heroes first, sorted by role. Clicking an empty slot offers the available heroes."
+    ]
+   }
   },
   {
    "v": "1.25.1",
@@ -65,7 +125,15 @@
     "Les groupes tuant plus vite, chaque niveau demande environ 20 % d’expérience en plus : l’aventure garde ses 200 heures environ. Vos niveaux et votre expérience sont conservés.",
     "Le détail d’une compétence de zone (touche Alt) donne le vrai coefficient appliqué à chaque cible en meute.",
     "Caserne : 25 héros au niveau maximum au lieu de 24, soit cinq groupes complets. Les trois derniers niveaux donnent 15, 20 puis 25 places."
-   ]
+   ],
+   "en": {
+    "titre": "Weaker classes catch up",
+    "points": [
+     "Damage rebalanced for the twenty-one damage specializations, measured from level 5 to level 80, on a boss and while exploring.",
+     "Poisons, bleeds and curses are no longer wasted on an enemy about to fall.",
+     "Barracks: 25 heroes at maximum level instead of 24, or five full groups."
+    ]
+   }
   },
   {
    "v": "1.25.0",
@@ -82,7 +150,17 @@
     "Prestige : répartition automatique des points, avec quatre profils au choix, pour un héros ou pour tous.",
     "Nouvelle partie : Paramètres > Parties permet de tout recommencer sans rien perdre. La partie actuelle est mise de côté et se reprend quand vous voulez ; apparences, lueurs et passe de saison sont communs.",
     "Passe de saison sur une seule ligne, qui défile de gauche à droite et s’ouvre sur votre niveau. Dans la boutique, l’onglet « Robes » s’appelle maintenant « Familiers »."
-   ]
+   ],
+   "en": {
+    "titre": "A much longer adventure",
+    "points": [
+     "The game is clearly harder and longer: allow about 200 hours of exploration, absences included, to bring a first group to level 80.",
+     "Loot is much rarer, and regions, bosses, dungeons and raids are tougher. Losing, gearing up and trying again is now part of the adventure.",
+     "Revenge: after a failure in a dungeon or raid, the group gears up where it wins, then tries again on its own, looping until victory.",
+     "Determination: each defeat slightly weakens the boss that inflicted it, up to 20%.",
+     "“Long cooldowns” frame, “Cosmetics” tab, automatic prestige, new game without losing the current one, single-line season pass."
+    ]
+   }
   },
   {
    "v": "1.24.1",
@@ -102,23 +180,16 @@
     "Huit nouveaux costumes complets : Lame sans maître, Capitaine noyé, Matou du Fanal, Phénix, Automate à ressort, Croque-mort, Grenouille de pluie et Seigneur des cendres.",
     "Tout s’essaie déjà sur vos héros, au repos, en marche ou en plein coup. Rien n’est en vente pour l’instant.",
     "La fenêtre de la boutique est resserrée : on voit beaucoup plus d’articles d’un coup, sans défiler sur un grand écran."
-   ]
-  },
-  {
-   "v": "1.23.0",
-   "date": "2026-12-24",
-   "titre": "La boutique et le passe de saison",
-   "points": [
-    "Nouvelle fenêtre « Boutique et passe de saison » (touche B). Elle ne change que l’apparence : aucun article ne donne de puissance, d’expérience ni d’objet. Rien n’est en vente pour l’instant.",
-    "Passe de saison « La Veillée des lanternes » : trente niveaux, qui avancent avec tout ce que font vos groupes, même pendant votre absence. Pas de date de fin. La première ligne est pour tout le monde ; la seconde arrivera avec la sortie du jeu sur Steam et s’essaie déjà.",
-    "Douze costumes complets, portés par-dessus l’équipement : Porteur de lanterne, Messager corbeau, Chapeau de Clairsève, Roi des courges, Dragonnet… Votre vraie tenue ne change pas.",
-    "Huit auras animées autour des héros, six robes de familier, sept cadres de portrait et trois titres.",
-    "Les lueurs, gagnées avec les niveaux du passe, s’échangent contre onze articles du catalogue. Elles ne se vendent pas.",
-    "Cabine d’essayage : tout s’essaie sur chacun de vos héros, au repos, en marche ou en plein coup. Personnages > Apparence permet aussi de changer ce qu’il porte.",
-    "Absence : un boss de région en cours à certains moments pouvait encore être compté plusieurs fois. C’est corrigé."
-   ]
+   ],
+   "en": {
+    "titre": "New costumes and weapon appearances",
+    "points": [
+     "Shop: new “Weapons” category, with eight appearances that dress every weapon in the game.",
+     "Eight new full costumes, from the Beacon Tomcat to the Lord of Ashes. Everything can be tried on your heroes. Nothing is on sale for now."
+    ]
+   }
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.28.0.igcmaj",
- "taille": 644701
+ "fichier": "Idle-Guild-Chronicles-1.29.0.igcmaj",
+ "taille": 746023
 }
