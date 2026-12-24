@@ -1,9 +1,22 @@
 {
- "v": "1.21.1",
- "date": "2026-12-23",
+ "v": "1.22.0",
+ "date": "2026-12-24",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.22.0",
+   "date": "2026-12-24",
+   "titre": "Exploration périlleuse et boss de région",
+   "points": [
+    "Carte : chaque région, sauf la première, a maintenant deux modes au choix. En « Périlleux », les monstres sont bien plus forts et chaque région a ses propres pouvoirs. En échange : plus d’expérience, d’or et de matériaux, des objets de 6 niveaux plus haut et bien plus souvent épiques. Après trois défaites d’affilée, le groupe revient tout seul à l’exploration normale.",
+    "Chaque boss de région vaincu en Périlleux donne une grosse récompense à réclamer et une marque ✦ sur la carte. Trois nouveaux hauts faits, et le titre « l’Intrépide ».",
+    "Les boss de région demandent un vrai groupe : trois héros pour le deuxième, puis cinq, avec un tank et un soigneur. La carte dit ce qui manque à votre groupe, et l’annonce d’une défaite aussi.",
+    "Tanks : leurs dégâts baissent, surtout contre les groupes d’ennemis, où le guerrier passait devant la plupart des combattants. Ils font maintenant environ la moitié des dégâts d’un combattant. Leur résistance ne change pas, et ils gardent toujours les ennemis sur eux.",
+    "Pendant une absence, chaque boss de région était compté plusieurs fois, et trop peu de monstres l’étaient. Le bilan correspond maintenant à ce que le groupe aurait vraiment fait.",
+    "« Où farmer ? » et la table de butin des régions tiennent compte du mode Périlleux."
+   ]
+  },
   {
    "v": "1.21.1",
    "date": "2026-12-23",
@@ -88,21 +101,8 @@
     "Chaque groupe affiche ses synergies. S’il est incomplet, « Compléter » lui ajoute les héros libres qui lui vont le mieux.",
     "Il manque un protecteur ou un soigneur ? Le jeu propose le héros à changer de spécialisation."
    ]
-  },
-  {
-   "v": "1.18.0",
-   "date": "2026-12-23",
-   "titre": "Le colosse d’os",
-   "points": [
-    "Nécromancien de sang (protecteur) : au combat, les ossements se referment sur lui et il devient un colosse d’os cornu, un cœur de sang entre les côtes et une faux à la place du bras.",
-    "Il frappe, rugit, encaisse et marche avec ses propres mouvements, et reprend forme humaine au repos.",
-    "Son équipement se voit sur le colosse : casque, épaulières, plastron, brassards et ceinture. La couleur des cheveux donne celle des os et du sang.",
-    "Pour le voir : Personnages > Statistiques, bouton « Colosse d’os ». Cliquez sur lui, il attaque.",
-    "Vous préférez le voir en humain ? Personnages > Apparence > Se transformer au combat.",
-    "C’est une affaire d’apparence : ses points de vie, ses dégâts et ses soins ne changent pas."
-   ]
   }
  ],
- "fichier": "Idle-Guild-Chronicles-1.21.1.igcmaj",
- "taille": 569103
+ "fichier": "Idle-Guild-Chronicles-1.22.0.igcmaj",
+ "taille": 571468
 }
