@@ -1,0 +1,74 @@
+name: Discord Release Announcement
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Publish release on Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python3 <<'PY'
+          import json
+          import os
+          import urllib.request
+
+          with open(os.environ["GITHUB_EVENT_PATH"]) as f:
+              release = json.load(f)["release"]
+
+          version = release["tag_name"]
+          name = release["name"] or version
+          url = release["html_url"]
+          notes = release["body"] or "Une nouvelle version est disponible !"
+
+          if len(notes) > 3800:
+              notes = notes[:3800] + "\n\n... Suite sur GitHub."
+
+          payload = {
+              "username": "Idle Guild Chronicles",
+              "allowed_mentions": {"parse": []},
+              "embeds": [{
+                  "title": f"⚔️ {name}",
+                  "url": url,
+                  "description": notes,
+                  "color": 15844367,
+                  "fields": [
+                      {
+                          "name": "📦 Version",
+                          "value": version,
+                          "inline": True
+                      },
+                      {
+                          "name": "🔗 Mise à jour",
+                          "value": f"[Voir la release]({url})",
+                          "inline": True
+                      }
+                  ],
+                  "footer": {
+                      "text": "Idle Guild Chronicles • Patch Notes"
+                  },
+                  "timestamp": release["published_at"]
+              }]
+          }
+
+          request = urllib.request.Request(
+              os.environ["DISCORD_WEBHOOK_URL"],
+              data=json.dumps(payload).encode("utf-8"),
+              headers={
+                  "Content-Type": "application/json",
+                  "User-Agent": "IdleGuildChronicles/1.0"
+              },
+              method="POST"
+          )
+
+          with urllib.request.urlopen(request) as response:
+              print("Discord notification sent:", response.status)
+          PY
