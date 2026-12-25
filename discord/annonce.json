@@ -1,12 +1,12 @@
 {
-  "v": "1.34.0",
-  "titre": "One team. No way out.",
-  "intro": "Wardens, the Experience and Gold maps just got a lot meaner. Pick your five best heroes, send them in, and watch them fight for every step. Nobody comes to help. Nobody walks out.",
+  "v": "1.35.0",
+  "titre": "One week. One choice.",
+  "intro": "Wardens, your efforts finally have a payday. Raids now run on a weekly rhythm, and every Wednesday the Wardens' Vault opens for each of your heroes. The harder you pushed last week, the better what is waiting inside.",
   "points": [
-    "🔒 **Locked in.** One team of five per opening. No reinforcements and no exit until the map closes, unless you change their mission.",
-    "🌊 **Merciless waves.** Each one hits harder than the last. Even your best team will hit the wall, fall back and try again.",
-    "💰 **Worth the risk.** About twice the experience, or two to three times the gold of a region.",
-    "👁️ **Front-row seat.** The game takes you straight to their fight the moment they leave.",
-    "🧭 **Hands-free.** Choose one team per map and it goes on its own at every opening."
+    "⚔️ **Weekly raids.** Each hero can defeat each boss once per week and per difficulty. Wipes never count, so keep trying. Every kill drops its full loot, more generous than before.",
+    "🎁 **The Wardens' Vault.** Up to nine slots, filled by raid bosses, heroic dungeons and keys, and feats out in the world. Each hero of level 60 and above picks one reward.",
+    "🌙 **Nothing you need?** Trade the vault for up to 90 moon shards instead.",
+    "✨ **One click for the whole guild.** Open every vault at once with the best pick for each hero, or let them open on their own.",
+    "🧭 **Always something to do.** Raid finished? Your group rolls straight into dungeons until Wednesday, and the To do panel shows who still has nothing in the vault."
   ]
 }

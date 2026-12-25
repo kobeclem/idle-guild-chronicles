@@ -1,9 +1,37 @@
 {
- "v": "1.34.0",
+ "v": "1.35.0",
  "date": "2026-12-25",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.35.0",
+   "date": "2026-12-25",
+   "titre": "Raids de la semaine et Coffre des Veilleurs",
+   "points": [
+    "Raids : chaque héros bat chaque boss une fois par semaine et par difficulté. Un échec ne compte pas, on réessaie autant qu’on veut.",
+    "Tous les boss reviennent le mercredi. Chaque boss vaincu laisse toujours un butin complet, plus fourni qu’avant.",
+    "Dans un groupe, seuls partent les héros qui ont encore des boss à battre. Une fois le raid fini, le groupe enchaîne les donjons.",
+    "Coffre des Veilleurs : le mercredi, chaque héros de niveau 60 et plus choisit une récompense pour ses efforts de la semaine passée.",
+    "Neuf cases à ouvrir : 2, 4 et 6 boss de raid ; 1, 4 et 8 donjons héroïques, mythiques ou à clé ; 2, 4 et 8 exploits dans le monde.",
+    "Plus la semaine a été difficile, plus l’objet est fort. Rien d’utile ? Prenez jusqu’à 90 éclats de lune à la place.",
+    "Ouvrez les coffres un par un, tous d’un clic avec le meilleur choix pour chacun, ou laissez-les s’ouvrir tout seuls.",
+    "Le cadre À faire signale les coffres à ouvrir, le raid de la semaine et les héros qui n’ont encore rien pour mercredi."
+   ],
+   "en": {
+    "titre": "Weekly raids and the Wardens' Vault",
+    "points": [
+     "Raids: each hero defeats each boss once per week and per difficulty. A failed attempt does not count, try again as often as you like.",
+     "All bosses come back on Wednesday. Every boss defeated always leaves its full loot, more generous than before.",
+     "In a group, only the heroes who still have bosses to defeat set out. Once the raid is done, the group moves on to dungeons.",
+     "Wardens' Vault: on Wednesday, each hero of level 60 and above picks a reward for last week's efforts.",
+     "Nine slots to open: 2, 4 and 6 raid bosses; 1, 4 and 8 heroic, mythic or keystone dungeons; 2, 4 and 8 feats in the world.",
+     "The harder the week, the stronger the item. Nothing useful? Take up to 90 moon shards instead.",
+     "Open the vaults one by one, all in one click with the best pick for each hero, or let them open on their own.",
+     "The To do panel points out vaults to open, the raid of the week and heroes who have nothing yet for Wednesday."
+    ]
+   }
+  },
   {
    "v": "1.34.0",
    "date": "2026-12-25",
@@ -209,35 +237,8 @@
      "Small windows: the top-right buttons no longer run off the screen."
     ]
    }
-  },
-  {
-   "v": "1.27.0",
-   "date": "2026-12-24",
-   "titre": "Un vrai tutoriel : le Carnet du Fanal",
-   "points": [
-    "Le Carnet du Fanal guide pas à pas une nouvelle partie : cinquante étapes en huit chapitres, du premier combat au prestige. Chacune dit quoi faire, à quoi cela sert, et donne une récompense.",
-    "Un repère doré entoure ce qu’il faut cliquer : la bonne icône, le bon onglet, le bon bouton. Il choisit même pour vous la recrue du rôle qui manque ou la pièce utile à fabriquer.",
-    "Une étape que vous ne pouvez pas encore faire ne bloque rien : elle dit ce qui manque et laisse passer la suivante. Au besoin, le Fanal donne un coup de pouce.",
-    "Le cadre « À faire » est refait : l’étape du moment en haut, ce qui avance tout seul en dessous, puis les suggestions les plus utiles, avec leur raison au survol.",
-    "Bouton Carnet, onglet « Que faire maintenant ? » : toutes les suggestions, rangées en quatre groupes. De nouvelles y apparaissent : sac presque plein, groupe sans protecteur ou sans soigneur, pièce à améliorer, châsse vide, enchantement en réserve, recherche possible, meilleure pièce chez l’Intendant…",
-    "Onglet « À quoi ça sert ? » : les dix bâtiments dans l’ordre conseillé, les huit métiers, l’équipement, les compétences et tous les écrans, expliqués simplement.",
-    "Chaque écran s’explique à la première visite, et le bouton « ? » de sa fenêtre rouvre l’explication quand vous voulez. Survolez une ligne : l’élément dont elle parle s’entoure.",
-    "Guilde et Artisanat : la fiche d’un bâtiment ou d’un métier dit ce qu’il change vraiment, et quand s’en occuper.",
-    "Partie en cours : ce que vous avez déjà fait est coché tout seul, sans rien vous imposer. « Relire depuis le début », dans le Carnet, remet toutes les leçons.",
-    "Les marchands renouvellent leur étalage dès que l’un d’eux s’ouvre à vous, aux niveaux 10 et 60, sans attendre l’heure. La liste de ce qu’ouvre chaque niveau de guilde est corrigée."
-   ],
-   "en": {
-    "titre": "A real tutorial: the Beacon Guidebook",
-    "points": [
-     "The Beacon Guidebook guides a new game step by step: about fifty steps in eight chapters, from the first fight to prestige. Each one says what to do and what it is for, and gives a reward.",
-     "A golden marker surrounds what you need to click: the right icon, the right tab, the right button.",
-     "A step you cannot do yet blocks nothing: it says what is missing and lets the next one through.",
-     "The “To do” frame has been redone: the current step at the top, then the most useful suggestions, with the reason on hover.",
-     "“What is it for?” tab: buildings, professions, gear, abilities and every screen, explained simply. The “?” button of each window opens its explanation."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.34.0.igcmaj",
- "taille": 784546
+ "fichier": "Beaconwardens-1.35.0.igcmaj",
+ "taille": 792456
 }
