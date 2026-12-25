@@ -1,9 +1,41 @@
 {
- "v": "1.42.0",
+ "v": "1.43.0",
  "date": "2026-12-25",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.43.0",
+   "date": "2026-12-25",
+   "titre": "Une saison, un sommet",
+   "points": [
+    "Maximum de la saison : plus aucune pièce ne dépasse 280 de niveau d’objet, Forge comprise. 280 pour les pièces d’ensemble et les objets uniques, 270 pour les autres. Une prochaine saison relèvera ce maximum.",
+    "Vos pièces au-dessus y sont ramenées. Elles gardent leurs améliorations, leurs gemmes, leurs enchantements et leurs effets.",
+    "La Grande Veillée s’en va : son butin montait sans fin. Les groupes qui s’y trouvaient repartent explorer.",
+    "Les ensembles de classe deviennent les meilleures pièces du jeu. En raid, ils tombent plus haut que le reste : légendaires une fois sur deux en normal, toujours en héroïque et en mythique.",
+    "Deux effets légendaires : c’est maintenant réservé aux pièces d’ensemble mythiques. L’ascension éveille le second, et celles que vous avez déjà le reçoivent tout de suite. Vos autres objets à deux effets gardent les leurs.",
+    "Clés au-dessus de +23 : chaque niveau élève le coffre de mercredi, jusqu’à 260 avec une clé +30, et donne plus d’objets, d’éclats de lune et de noyaux.",
+    "Toutes les clés rapportent plus d’éclats de lune qu’avant.",
+    "Maître d’armes : deux pièces d’ensemble légendaires dans chaque étalage, contre 200 insignes.",
+    "« À faire » compte vos héros qui portent déjà quatre pièces de leur ensemble.",
+    "Renommer sa guilde change maintenant aussi son nom dans l’arène, celui que voient les autres joueurs. C’est au choix, dans la même fenêtre."
+   ],
+   "en": {
+    "titre": "One season, one summit",
+    "points": [
+     "Season maximum: no piece goes above item level 280 any more, Forge included. 280 for set pieces and unique items, 270 for the others. A future season will raise this maximum.",
+     "Your pieces above it are brought back down to it. They keep their upgrades, gems, enchantments and effects.",
+     "The Great Vigil is leaving: its loot kept climbing forever. Groups that were in it go back to exploring.",
+     "Class sets become the best pieces in the game. In raids, they drop higher than the rest: legendary half the time in normal, always in heroic and mythic.",
+     "Two legendary effects: this is now reserved for mythic set pieces. Ascension awakens the second one, and those you already own receive it right away. Your other items with two effects keep theirs.",
+     "Keys above +23: each level raises Wednesday’s vault, up to 260 with a +30 key, and gives more items, moon shards and cores.",
+     "All keys give more moon shards than before.",
+     "Weapon Master: two legendary set pieces in every stock, for 200 badges.",
+     "“To do” counts your heroes who already wear four pieces of their set.",
+     "Renaming your guild now also changes its name in the arena, the one other players see. You choose, in the same window."
+    ]
+   }
+  },
   {
    "v": "1.42.0",
    "date": "2026-12-25",
@@ -193,36 +225,8 @@
      "What you have already unlocked stays unlocked, and between levels 60 and 79 opponents are a little gentler."
     ]
    }
-  },
-  {
-   "v": "1.35.0",
-   "date": "2026-12-25",
-   "titre": "Raids de la semaine et Coffre des Veilleurs",
-   "points": [
-    "Raids : chaque héros bat chaque boss une fois par semaine et par difficulté. Un échec ne compte pas, on réessaie autant qu’on veut.",
-    "Tous les boss reviennent le mercredi. Chaque boss vaincu laisse toujours un butin complet, plus fourni qu’avant.",
-    "Dans un groupe, seuls partent les héros qui ont encore des boss à battre. Une fois le raid fini, le groupe enchaîne les donjons.",
-    "Coffre des Veilleurs : le mercredi, chaque héros de niveau 60 et plus choisit une récompense pour ses efforts de la semaine passée.",
-    "Neuf cases à ouvrir : 2, 4 et 6 boss de raid ; 1, 4 et 8 donjons héroïques, mythiques ou à clé ; 2, 4 et 8 exploits dans le monde.",
-    "Plus la semaine a été difficile, plus l’objet est fort. Rien d’utile ? Prenez jusqu’à 90 éclats de lune à la place.",
-    "Ouvrez les coffres un par un, tous d’un clic avec le meilleur choix pour chacun, ou laissez-les s’ouvrir tout seuls.",
-    "Le cadre À faire signale les coffres à ouvrir, le raid de la semaine et les héros qui n’ont encore rien pour mercredi."
-   ],
-   "en": {
-    "titre": "Weekly raids and the Wardens' Vault",
-    "points": [
-     "Raids: each hero defeats each boss once per week and per difficulty. A failed attempt does not count, try again as often as you like.",
-     "All bosses come back on Wednesday. Every boss defeated always leaves its full loot, more generous than before.",
-     "In a group, only the heroes who still have bosses to defeat set out. Once the raid is done, the group moves on to dungeons.",
-     "Wardens' Vault: on Wednesday, each hero of level 60 and above picks a reward for last week's efforts.",
-     "Nine slots to open: 2, 4 and 6 raid bosses; 1, 4 and 8 heroic, mythic or keystone dungeons; 2, 4 and 8 feats in the world.",
-     "The harder the week, the stronger the item. Nothing useful? Take up to 90 moon shards instead.",
-     "Open the vaults one by one, all in one click with the best pick for each hero, or let them open on their own.",
-     "The To do panel points out vaults to open, the raid of the week and heroes who have nothing yet for Wednesday."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.42.0.igcmaj",
- "taille": 822530
+ "fichier": "Beaconwardens-1.43.0.igcmaj",
+ "taille": 823889
 }

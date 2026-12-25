@@ -1,12 +1,14 @@
 {
-  "v": "1.42.0",
-  "titre": "Names of our own.",
-  "intro": "Wardens, on the way to our January 31 release, your heroes get names that belong to Beaconwardens and to nobody else.",
+  "v": "1.43.0",
+  "titre": "One season, one summit.",
+  "intro": "Wardens, the climb finally has a top. Reach it, plant your flag, and start arguing about who got there first.",
   "points": [
-    "🛡️ **29 specializations renamed.** Bulwark, Rime, Packleader, Ironhide, Nightdancer, Hexer and friends. Berserker looked at the list and refused to change.",
-    "📜 **About a hundred abilities and talents** follow, in both English and French.",
-    "🧮 **Same heroes, same numbers.** Effects, icons, talents, priorities and gear are exactly as you left them.",
-    "🗝️ **Rising Mythic.** That is the new name of the endless keys, for groups who think Mythic is a warm-up.",
-    "🎬 **Meet the classes.** Our new series of Shorts shows the ten classes and their three specializations, one class at a time. Which one is yours?"
+    "🏔️ **Season maximum: item level 280.** Loot no longer climbs forever, so “best in slot” means something again. A future season will raise the ceiling.",
+    "👑 **Class sets are now the best pieces in the game.** In raids they drop higher than everything else, always legendary in heroic and mythic. Once mythic, they are the only pieces that carry two legendary effects.",
+    "🗝️ **Keys above +23 pay off.** Every level raises Wednesday's vault, up to 260 with a +30 key, with more items, moon shards and cores on the way.",
+    "🌙 **Goodbye, Great Vigil.** Its loot had no limit. Your pieces above the maximum come back down to it, and keep their upgrades, gems, enchantments and effects.",
+    "⭐ **Weapon Master:** two legendary set pieces in every stock, for the unlucky among us.",
+    "🛡️ **Names of our own.** 29 specializations and about a hundred abilities have new names: Bulwark, Rime, Packleader, Hexer… Berserker looked at the list and refused to change.",
+    "🏷️ **Rename your guild,** and your arena name can follow."
   ]
 }
