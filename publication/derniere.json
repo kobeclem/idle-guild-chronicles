@@ -1,9 +1,39 @@
 {
- "v": "1.37.0",
+ "v": "1.38.0",
  "date": "2026-12-25",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.38.0",
+   "date": "2026-12-25",
+   "titre": "Plus personne n’attend au camp",
+   "points": [
+    "Raids à plusieurs groupes : deux groupes de cinq se retrouvent pour un raid à dix, sans former un troisième groupe.",
+    "Le raid fini, chacun reprend sa mission où il en était. Un donjon interrompu repart au même boss.",
+    "Faire le tour : les raids ensemble, puis un donjon par groupe en même temps. Le mercredi, tout le monde se retrouve, même jeu fermé.",
+    "Pour les lier : Raids avec, dans l’écran des raids, le tour automatique ou l’écran Groupes. Jusqu’à quatre groupes pour un raid à vingt.",
+    "Un groupe de dix se coupe en deux équipes de cinq d’un clic, avec un protecteur et un soigneur dans chacune. Un raid en cours continue.",
+    "Groupes automatiques : les raids se forment en équipes de cinq réunies, au choix.",
+    "À droite de l’écran, on voit avec qui le groupe est en raid et ce que chacun fera ensuite.",
+    "Le cadre À faire signale un groupe dont la moitié attend, et les groupes à réunir pour les raids.",
+    "Corrigé : en raid, le cadre des longues recharges ne dépasse plus de l’écran."
+   ],
+   "en": {
+    "titre": "Nobody waits at camp anymore",
+    "points": [
+     "Joint raids: two groups of five come together for a ten-hero raid, with no need for a third group.",
+     "Once the raid is over, each group resumes its mission where it left off. An interrupted dungeon restarts at the same boss.",
+     "Run the tour: raids together, then one dungeon per group at the same time. On Wednesday everyone meets up again, even with the game closed.",
+     "To link them: Raids with, on the raid screen, in the automatic tour or on the Groups screen. Up to four groups for a twenty-hero raid.",
+     "A group of ten splits into two teams of five in one click, with a tank and a healer in each. A raid in progress goes on.",
+     "Automatic groups: raids can be formed as joined teams of five.",
+     "On the right of the screen, see who the group is raiding with and what each one will do next.",
+     "The To do panel points out a group whose other half is waiting, and groups to bring together for raids.",
+     "Fixed: in raids, the long cooldowns panel no longer runs off the screen."
+    ]
+   }
+  },
   {
    "v": "1.37.0",
    "date": "2026-12-25",
@@ -209,38 +239,8 @@
      "World map: the departure button is visible without scrolling in relit regions."
     ]
    }
-  },
-  {
-   "v": "1.30.0",
-   "date": "2026-12-24",
-   "titre": "Dix étapes par région, et les cartes d’expérience et d’or en vrai",
-   "points": [
-    "Chaque région compte maintenant dix étapes, de plus en plus dures et de mieux en mieux payées, puis son boss. Le battre rallume le fanal et ouvre la région suivante.",
-    "Un gardien ferme chaque étape et laisse toujours un objet, rare ou mieux à la dixième. Les gardiens battus du premier coup rendent les suivants plus forts.",
-    "Battu, le groupe s’équipe une étape plus bas puis réessaie tout seul, et chaque défaite affaiblit un peu le gardien.",
-    "Le chemin des dix étapes se lit dans le cadre de la mission et sur la carte : étape en cours, gardien qui attend, défaites et meilleur essai.",
-    "L’aventure dure plus longtemps : environ 215 heures jusqu’au niveau 80, contre 200 avant.",
-    "Vos régions rallumées le restent. Celle en cours garde son avancée, convertie en étapes.",
-    "Le mode Périlleux s’ouvre une fois le fanal de la région rallumé.",
-    "Cartes d’expérience et d’or : quand un groupe y part, l’écran le suit et montre la carte et son combat, puis revient avec lui. À couper d’une case sur la fiche de la carte.",
-    "Sur la carte du monde, un groupe parti là-bas se voit à cet endroit, avec son combat en direct et un bouton « Voir le combat ». Plus de héros à deux endroits à la fois."
-   ],
-   "en": {
-    "titre": "Ten stages per region, and experience and gold maps you can really see",
-    "points": [
-     "Every region now has ten stages, harder and better paid each time, then its boss. Beating it relights the beacon and opens the next region.",
-     "A guardian closes each stage and always drops an item, rare or better at the tenth. Guardians beaten on the first try make the next ones stronger.",
-     "When defeated, the group gears up one stage lower and tries again by itself, and every defeat weakens the guardian a little.",
-     "The path of ten stages can be read in the mission frame and on the map: current stage, waiting guardian, defeats and best attempt.",
-     "The adventure lasts longer: about 215 hours to level 80, up from 200.",
-     "Beacons you have relit stay lit. The region in progress keeps its progress, converted into stages.",
-     "Perilous mode opens once the region's beacon is relit.",
-     "Experience and gold maps: when a group leaves for one, the screen follows it, shows the map and its fight, then comes back with it. A checkbox on the map's panel turns this off.",
-     "On the world map, a group that went there is shown in that place, with its fight live and a “Watch the fight” button. No more heroes in two places at once."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.37.0.igcmaj",
- "taille": 803586
+ "fichier": "Beaconwardens-1.38.0.igcmaj",
+ "taille": 807944
 }
