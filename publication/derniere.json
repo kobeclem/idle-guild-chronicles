@@ -1,9 +1,37 @@
 {
- "v": "1.33.0",
+ "v": "1.34.0",
  "date": "2026-12-25",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.34.0",
+   "date": "2026-12-25",
+   "titre": "Cartes d’expérience et d’or : une seule équipe, et des vagues sans pitié",
+   "points": [
+    "Une seule équipe de cinq par ouverture : une fois entrée, plus personne d’autre n’y va avant la prochaine.",
+    "L’équipe est enfermée jusqu’à la fermeture. Personne ne la rejoint, personne n’en sort, sauf si vous changez sa mission.",
+    "Les vagues se multiplient au lieu de s’additionner : même la meilleure équipe finit par buter, reculer et réessayer.",
+    "Les gains ne s’emballent plus avec l’équipement : autour de deux fois l’expérience et deux à trois fois l’or d’une région.",
+    "Battue dès la première vague, une équipe la retrouve un peu plus faible à chaque essai : elle finit toujours par avancer.",
+    "Le jeu montre le combat de cette équipe dès qu’elle part, et aussi à l’ouverture du jeu ou au retour d’une absence.",
+    "Vous choisissez une seule équipe par carte pour y aller toute seule.",
+    "Les records d’avant sont ramenés à la vague de même difficulté."
+   ],
+   "en": {
+    "titre": "Experience and gold maps: a single team, and merciless waves",
+    "points": [
+     "A single team of five per opening: once it is in, nobody else goes there before the next one.",
+     "The team is locked in until closing. Nobody joins it, nobody leaves it, unless you change its mission.",
+     "Waves multiply instead of adding up: even the best team ends up hitting a wall, falling back and trying again.",
+     "Gains no longer explode with gear: about twice the experience and two to three times the gold of a region.",
+     "Beaten by the very first wave, a team finds it slightly weaker on each try: it always ends up moving forward.",
+     "The game shows this team's fight as soon as it leaves, and also when the game opens or when you come back.",
+     "You choose a single team per map to go there on its own.",
+     "Earlier records are brought back to the wave of the same difficulty."
+    ]
+   }
+  },
   {
    "v": "1.33.0",
    "date": "2026-12-25",
@@ -208,32 +236,8 @@
      "“What is it for?” tab: buildings, professions, gear, abilities and every screen, explained simply. The “?” button of each window opens its explanation."
     ]
    }
-  },
-  {
-   "v": "1.26.0",
-   "date": "2026-12-24",
-   "titre": "De vrais ensembles de classe",
-   "points": [
-    "Trente ensembles de classe, trois par classe : un dans les donjons, un dans les raids 1 et 2, un dans les raids 3 et 4. Cinq pièces chacun : tête, épaules, torse, gants et jambes.",
-    "Leurs bonus à deux et à quatre pièces dépendent de la spécialisation active : un voleur Assassinat, Combat ou Ombre ne tire pas la même chose des mêmes pièces. Changer de spécialisation change aussitôt les bonus.",
-    "La caractéristique principale des pièces suit aussi la spécialisation : un druide garde son ensemble en passant de Sauvagerie à Restauration.",
-    "Cent quatre-vingts bonus en tout, chacun réglé en combat pour que tous les ensembles d’un même rang se valent.",
-    "Chaque ensemble a sa propre silhouette, visible en combat, sur les portraits et sur les icônes, de plus en plus imposante avec le rang.",
-    "L’infobulle d’une pièce montre le bonus de la spécialisation active, et avec Alt celui des deux autres. Collections > Ensembles présente les trente tenues, portées par votre héros.",
-    "Les pièces d’ensemble tombent dès les donjons normaux, et l’Intendant des sceaux en vend deux à chaque arrivage. Les anciens ensembles, liés au type d’armure, ne tombent plus, mais ceux que vous avez gardent leurs bonus.",
-    "Groupes : la colonne de gauche montre d’abord les héros disponibles, rangés par rôle, avec un filtre ; elle reste visible quand on descend. Cliquer sur une place vide propose les héros disponibles, à ajouter d’un clic."
-   ],
-   "en": {
-    "titre": "Real class sets",
-    "points": [
-     "Thirty class sets, three per class: one in dungeons, one in raids 1 and 2, one in raids 3 and 4. Five pieces each.",
-     "Their two- and four-piece bonuses depend on the active specialization: changing specialization changes them at once.",
-     "Each set has its own silhouette, visible in combat, on portraits and on icons.",
-     "Groups: the left column shows available heroes first, sorted by role. Clicking an empty slot offers the available heroes."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.33.0.igcmaj",
- "taille": 783680
+ "fichier": "Beaconwardens-1.34.0.igcmaj",
+ "taille": 784546
 }
