@@ -1,9 +1,39 @@
 {
- "v": "1.31.0",
- "date": "2026-12-24",
+ "v": "1.32.0",
+ "date": "2026-12-25",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.32.0",
+   "date": "2026-12-25",
+   "titre": "L’Arène : 5, 10 et 20 contre les autres joueurs",
+   "points": [
+    "Nouvel écran Arène (touche J) : votre équipe contre celle d’un autre joueur, à 5, 10 ou 20. On affronte de vraies équipes, même quand leur propriétaire ne joue pas, et le combat se déroule devant vous.",
+    "Classement en ligne pour chaque format : sept ligues, d’Étincelle à Étoile du Nord, et une saison par mois. En fin de saison, votre meilleure ligue donne des lueurs, pour des apparences seulement.",
+    "À armes égales : tous au niveau 80, avec un équipement ramené au même ordre de grandeur. La composition, les talents et les priorités décident.",
+    "Quinze combats classés par jour et par format. Les dix premiers d’une saison comptent davantage, et battre plus fort que soi rapporte plus.",
+    "Historique : qui vous a attaqué, avec quel résultat, et le combat à revoir pendant trois jours.",
+    "Entre amis : copiez le code de votre équipe, votre ami le colle dans son jeu et l’affronte. Sans compte et sans effet sur le classement.",
+    "Entraînement : des équipes inventées par le jeu, pour essayer une composition.",
+    "Vos héros restent dans leur groupe : l’Arène n’interrompt ni leurs missions ni leur butin.",
+    "Le classement demande une connexion. Seuls partent le nom que vous choisissez et les héros de vos équipes ; un bouton efface tout."
+   ],
+   "en": {
+    "titre": "The Arena: 5, 10 and 20 against other players",
+    "points": [
+     "New Arena screen (J key): your team against another player's, with 5, 10 or 20 heroes. You fight real teams, even when their owner is not playing, and the fight plays out before your eyes.",
+     "Online ranking for each format: seven leagues, from Spark to North Star, and one season per month. At the end of a season, your best league grants glimmers, for appearances only.",
+     "Equal footing: everyone at level 80, with gear brought to a similar strength. Composition, talents and priorities decide.",
+     "Fifteen ranked fights per day and per format. The first ten of a season count for more, and beating a stronger team earns more.",
+     "History: who attacked you, with what result, and a replay of the fight for three days.",
+     "With friends: copy your team code, your friend pastes it into their game and fights it. No account needed, no effect on the ranking.",
+     "Training: teams made up by the game, to try out a composition.",
+     "Your heroes stay in their group: the Arena interrupts neither their missions nor their loot.",
+     "Ranking needs a connection. Only the name you choose and the heroes of your teams are sent; one button erases everything."
+    ]
+   }
+  },
   {
    "v": "1.31.0",
    "date": "2026-12-24",
@@ -196,35 +226,8 @@
      "Barracks: 25 heroes at maximum level instead of 24, or five full groups."
     ]
    }
-  },
-  {
-   "v": "1.25.0",
-   "date": "2026-12-24",
-   "titre": "Une aventure bien plus longue",
-   "points": [
-    "Le jeu est nettement plus dur et plus long : comptez environ 200 heures d’exploration, absences comprises, pour amener un premier groupe au niveau 80, au lieu d’une cinquantaine. Vos héros gardent leurs niveaux et leur équipement.",
-    "Butin bien plus rare, de plus en plus avec le niveau : une vingtaine à une quarantaine d’objets par heure pour un groupe, au lieu de trois cents. Les boss en laissent moins aussi, mais jamais de pièce commune. La carte dit les chances de chaque région.",
-    "Régions, boss, donjons, raids et boss mondiaux durcis. Perdre, s’équiper et réessayer fait maintenant partie de l’aventure.",
-    "Revanche : après un échec en donjon ou en raid, le groupe part s’équiper là où il gagne, puis réessaie tout seul, en boucle, jusqu’à la victoire. Le cadre Activité montre l’essai en cours, le meilleur résultat et le temps avant le prochain ; un bouton permet de réessayer tout de suite.",
-    "Détermination : chaque défaite affaiblit un peu le boss qui l’a infligée, jusqu’à 20 %. On peut rester bloqué un moment, jamais pour toujours.",
-    "Nouveau cadre « Longues recharges » : les compétences de deux minutes et plus, comme les résurrections de combat, avec le temps avant leur retour. Il se déplace, se redimensionne et se masque comme les autres, et la durée suivie se règle.",
-    "Personnages : onglet « Cosmétiques », avec costumes, armes, auras, familiers, cadres, titre et teintures, à porter d’un clic. Le héros reste visible à côté.",
-    "Prestige : répartition automatique des points, avec quatre profils au choix, pour un héros ou pour tous.",
-    "Nouvelle partie : Paramètres > Parties permet de tout recommencer sans rien perdre. La partie actuelle est mise de côté et se reprend quand vous voulez ; apparences, lueurs et passe de saison sont communs.",
-    "Passe de saison sur une seule ligne, qui défile de gauche à droite et s’ouvre sur votre niveau. Dans la boutique, l’onglet « Robes » s’appelle maintenant « Familiers »."
-   ],
-   "en": {
-    "titre": "A much longer adventure",
-    "points": [
-     "The game is clearly harder and longer: allow about 200 hours of exploration, absences included, to bring a first group to level 80.",
-     "Loot is much rarer, and regions, bosses, dungeons and raids are tougher. Losing, gearing up and trying again is now part of the adventure.",
-     "Revenge: after a failure in a dungeon or raid, the group gears up where it wins, then tries again on its own, looping until victory.",
-     "Determination: each defeat slightly weakens the boss that inflicted it, up to 20%.",
-     "“Long cooldowns” frame, “Cosmetics” tab, automatic prestige, new game without losing the current one, single-line season pass."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.31.0.igcmaj",
- "taille": 764883
+ "fichier": "Beaconwardens-1.32.0.igcmaj",
+ "taille": 777627
 }
