@@ -1,74 +1,31 @@
+# Annonce sur Discord la version en ligne, en anglais.
+# Le bouton « Publier » annonce déjà chaque nouvelle version. Celui-ci sert à la réannoncer, ou à annoncer une version publiée à la main.
 name: Discord Release Announcement
+run-name: Annoncer la version sur Discord
 
 on:
+  workflow_dispatch:
   release:
     types: [published]
 
 permissions:
   contents: read
 
+concurrency: discord
+
 jobs:
   announce:
     runs-on: ubuntu-latest
-
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
     steps:
-      - name: Publish release on Discord
+      - name: Annoncer sur Discord
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
-          python3 <<'PY'
-          import json
-          import os
-          import urllib.request
-
-          with open(os.environ["GITHUB_EVENT_PATH"]) as f:
-              release = json.load(f)["release"]
-
-          version = release["tag_name"]
-          name = release["name"] or version
-          url = release["html_url"]
-          notes = release["body"] or "Une nouvelle version est disponible !"
-
-          if len(notes) > 3800:
-              notes = notes[:3800] + "\n\n... Suite sur GitHub."
-
-          payload = {
-              "username": "Idle Guild Chronicles",
-              "allowed_mentions": {"parse": []},
-              "embeds": [{
-                  "title": f"⚔️ {name}",
-                  "url": url,
-                  "description": notes,
-                  "color": 15844367,
-                  "fields": [
-                      {
-                          "name": "📦 Version",
-                          "value": version,
-                          "inline": True
-                      },
-                      {
-                          "name": "🔗 Mise à jour",
-                          "value": f"[Voir la release]({url})",
-                          "inline": True
-                      }
-                  ],
-                  "footer": {
-                      "text": "Idle Guild Chronicles • Patch Notes"
-                  },
-                  "timestamp": release["published_at"]
-              }]
-          }
-
-          request = urllib.request.Request(
-              os.environ["DISCORD_WEBHOOK_URL"],
-              data=json.dumps(payload).encode("utf-8"),
-              headers={
-                  "Content-Type": "application/json",
-                  "User-Agent": "IdleGuildChronicles/1.0"
-              },
-              method="POST"
-          )
-
-          with urllib.request.urlopen(request) as response:
-              print("Discord notification sent:", response.status)
-          PY
+          set -euo pipefail
+          git clone --quiet --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" depot
+          v=$(jq -r .v depot/publication/derniere.json)
+          gh release view "v$v" > /dev/null 2>&1 || { echo "::error::La version $v n'est pas encore en ligne : lancez d'abord « Publier »."; exit 1; }
+          python3 depot/discord/annoncer.py

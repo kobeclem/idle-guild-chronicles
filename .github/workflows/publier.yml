@@ -24,6 +24,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
     steps:
       - name: Mettre la version en ligne
+        id: ligne
         run: |
           set -euo pipefail
           git clone --quiet --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" depot
@@ -75,6 +76,15 @@ jobs:
             --title "$(jq -r '"Version \(.v) — \(.notes[0].titre)"' derniere.json)" \
             --notes-file notes.md --latest
           echo "::notice::Version $v en ligne."
+          echo "neuve=1" >> "$GITHUB_OUTPUT"
+
+      # une annonce ratée n'empêche jamais la version d'être en ligne
+      - name: Annoncer sur Discord
+        if: ${{ steps.ligne.outputs.neuve == '1' }}
+        continue-on-error: true
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python3 depot/discord/annoncer.py
 
       - name: Retirer l'ancien projet.zip
         if: ${{ inputs.nettoyer }}
