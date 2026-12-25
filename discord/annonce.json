@@ -1,12 +1,12 @@
 {
-  "v": "1.40.0",
-  "titre": "One tour at a time.",
-  "intro": "Wardens, you asked, we split it. Dungeons are dungeons, raids are raids, and your groups no longer wander from one into the other.",
+  "v": "1.41.0",
+  "titre": "A hundred nights on watch.",
+  "intro": "Wardens, some of you hit level 300 of the pass in two days. We are impressed, and a little worried about your sleep. The Wardens' Pass is now a real climb.",
   "points": [
-    "🚪 **Two separate tours.** Dungeons on one side, raids on the other. The mixed tour is gone, and the Raids tab only shows raids.",
-    "🔁 **Back to work after the raid.** Once the week's raids are done, each group returns to what it was doing, right where it left off.",
-    "👑 **Who leads?** If a linked group already runs the raids, the window tells you which one and takes you there.",
-    "📋 **To do keeps an eye out.** A group back from its raids with nothing to do is pointed out straight away.",
-    "🔔 **The right name on your notifications.** Windows now says Beaconwardens, even if you installed the game before it was renamed."
+    "🏮 **100 levels.** The Wardens' Pass goes from 30 to 100 levels, and each one asks for a bit more than the last.",
+    "🌙 **A steadier pace.** The first points of the day are worth the most, later ones less and less. Raids always count in full. Expect about a month and a half for a large guild, with no end date.",
+    "🧸 **29 new rewards.** A rag bear, a two-hole ghost, a camp cook, a beekeeper, a walking thunderstorm, new weapon looks, auras, pet coats, frames and titles. The full pass line opens at our Steam release.",
+    "⏩ **Easy to browse.** Still one horizontal track, now with buttons to jump to your level or to the next item.",
+    "🎁 **Nothing is lost.** Up to level 30 you keep your level, beyond that you start again from 30. Your rewards and glimmers stay yours, and unclaimed bonus glimmers are paid out."
   ]
 }
