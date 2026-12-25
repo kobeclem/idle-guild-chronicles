@@ -1,14 +1,12 @@
 {
-  "v": "1.43.0",
-  "titre": "One season, one summit.",
-  "intro": "Wardens, the climb finally has a top. Reach it, plant your flag, and start arguing about who got there first.",
+  "v": "1.44.0",
+  "titre": "Gold is calling. Who goes?",
+  "intro": "Wardens, the gold map and the experience map used to open without a word. From now on, they knock first.",
   "points": [
-    "🏔️ **Season maximum: item level 280.** Loot no longer climbs forever, so “best in slot” means something again. A future season will raise the ceiling.",
-    "👑 **Class sets are now the best pieces in the game.** In raids they drop higher than everything else, always legendary in heroic and mythic. Once mythic, they are the only pieces that carry two legendary effects.",
-    "🗝️ **Keys above +23 pay off.** Every level raises Wednesday's vault, up to 260 with a +30 key, with more items, moon shards and cores on the way.",
-    "🌙 **Goodbye, Great Vigil.** Its loot had no limit. Your pieces above the maximum come back down to it, and keep their upgrades, gems, enchantments and effects.",
-    "⭐ **Weapon Master:** two legendary set pieces in every stock, for the unlucky among us.",
-    "🛡️ **Names of our own.** 29 specializations and about a hundred abilities have new names: Bulwark, Rime, Packleader, Hexer… Berserker looked at the list and refused to change.",
-    "🏷️ **Rename your guild,** and your arena name can follow."
+    "🗺️ **A map opens, you choose.** A window asks which group to send, with its heroes, its level or its damage, and what it is doing right now. One click, and it leaves.",
+    "⏳ **Ten seconds on the clock.** No answer? The game sends the most profitable team: the lowest-level one for experience, the one dealing the most damage for gold.",
+    "🙅 **“Nobody this time”** is a perfectly good answer. Everyone stays on their mission.",
+    "🏰 **Dungeons wait for you.** An interrupted dungeon now resumes at the same boss, timer included. Raids are never interrupted without your say.",
+    "⚙️ **Your rules.** On the world map, under “Gold” or “Experience”, pick the group that leaves without an answer, or turn the window off."
   ]
 }

@@ -1,9 +1,33 @@
 {
- "v": "1.43.0",
+ "v": "1.44.0",
  "date": "2026-12-25",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.44.0",
+   "date": "2026-12-25",
+   "titre": "Qui part ?",
+   "points": [
+    "Quand la carte d’or ou la carte d’expérience ouvre, une fenêtre vous demande quel groupe envoyer. Un clic, et il part.",
+    "Vous avez dix secondes. Sans réponse, le jeu envoie la plus rentable : l’équipe de plus bas niveau pour l’expérience, celle qui fait le plus de dégâts pour l’or.",
+    "Chaque groupe y montre ses héros, son niveau ou ses dégâts, et ce qu’il fait en ce moment. « Personne cette fois » laisse tout le monde à sa mission.",
+    "Un donjon interrompu reprend maintenant au même boss, chronomètre compris, à la fermeture de la carte. Un raid n’est jamais interrompu sans votre accord.",
+    "Au retour d’une absence, la fenêtre attend que vous ayez fermé le bilan.",
+    "Sur la carte du monde, « Or » et « Expérience » : choisissez le groupe qui part sans réponse, ou coupez cette fenêtre."
+   ],
+   "en": {
+    "titre": "Who goes?",
+    "points": [
+     "When the gold map or the experience map opens, a window asks which group to send. One click, and it leaves.",
+     "You have ten seconds. Without an answer, the game sends the most profitable team: the lowest-level one for experience, the one dealing the most damage for gold.",
+     "Each group shows its heroes, its level or its damage, and what it is doing right now. “Nobody this time” leaves everyone on their mission.",
+     "An interrupted dungeon now resumes at the same boss, timer included, when the map closes. A raid is never interrupted without your say.",
+     "When you come back from an absence, the window waits until you have closed the report.",
+     "On the world map, “Gold” and “Experience”: choose the group that leaves without an answer, or turn this window off."
+    ]
+   }
+  },
   {
    "v": "1.43.0",
    "date": "2026-12-25",
@@ -195,38 +219,8 @@
      "Guidebook, What is it for: all currencies gathered on one page."
     ]
    }
-  },
-  {
-   "v": "1.36.0",
-   "date": "2026-12-25",
-   "titre": "Normal, héroïque, mythique : de vraies marches",
-   "points": [
-    "Donjons et raids : chaque difficulté demande maintenant bien plus d’équipement que la précédente. Fini l’héroïque et le mythique battus dès le niveau 80.",
-    "Chaque boss gagne un piège en héroïque, puis un autre en mythique : 137 nouveaux pièges, sur 71 boss.",
-    "L’équipement conseillé se lit sous chaque difficulté. Vert : à votre portée. Rouge : il faut encore farmer.",
-    "Au départ, l’écran dit ce que votre groupe peut espérer, de Hors de portée à Facile.",
-    "Dans chaque lieu, les boss montent en puissance du premier au dernier, au lieu d’un mur au milieu.",
-    "Les clés mythiques suivent la même échelle, et l’équipement conseillé tient compte de leurs pouvoirs.",
-    "Le tour automatique choisit la difficulté d’après l’équipement du groupe. Après une défaite en raid, il part s’équiper avec des clés.",
-    "Le cadre À faire dit combien d’équipement il manque pour passer au cran suivant, et où le trouver.",
-    "Ce que vous avez déjà ouvert le reste, et entre les niveaux 60 et 79 les adversaires sont un peu plus doux."
-   ],
-   "en": {
-    "titre": "Normal, heroic, mythic: real steps",
-    "points": [
-     "Dungeons and raids: each difficulty now requires far better gear than the one before. No more heroic and mythic beaten as soon as you hit level 80.",
-     "Every boss gains a trap on heroic, then another one on mythic: 137 new traps across 71 bosses.",
-     "The recommended gear is shown under each difficulty. Green: within your reach. Red: there is still farming to do.",
-     "Before leaving, the screen tells you what your group can hope for, from Out of reach to Easy.",
-     "In each place, bosses grow stronger from the first to the last, instead of a wall in the middle.",
-     "Mythic keys follow the same scale, and the recommended gear takes their powers into account.",
-     "The automatic tour picks the difficulty from the group's gear. After a raid defeat, it goes gearing up with keys.",
-     "The To do panel says how much gear you are missing for the next step, and where to find it.",
-     "What you have already unlocked stays unlocked, and between levels 60 and 79 opponents are a little gentler."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.43.0.igcmaj",
- "taille": 823889
+ "fichier": "Beaconwardens-1.44.0.igcmaj",
+ "taille": 825672
 }
