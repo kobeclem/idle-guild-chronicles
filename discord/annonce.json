@@ -1,12 +1,12 @@
 {
-  "v": "1.38.0",
-  "titre": "Nobody waits at camp.",
-  "intro": "Wardens, half of your raid group used to sit by the fire while the other half ran dungeons. Not anymore. Your groups of five now raid together, then go their separate ways.",
+  "v": "1.39.0",
+  "titre": "Tell us everything.",
+  "intro": "Wardens, this one is about you. Found a bug? Got an idea? There is now a ladybug at the top right of your screen, and it goes straight to us.",
   "points": [
-    "🤝 **Joint raids.** Two groups of five team up for a ten-hero raid, four of them for a twenty-hero one. No extra group to build.",
-    "🔁 **Right back to work.** Once the raid is over, each group resumes its mission where it left off, down to the same dungeon boss.",
-    "🧭 **A tour with no downtime.** Raids together, then one dungeon per group at the same time. On Wednesday everyone meets up again, even with the game closed.",
-    "✂️ **Split in one click.** Turn a group of ten into two teams of five, each with a tank and a healer. A raid in progress just goes on.",
-    "📋 **It tells you.** The To do panel points out a group whose other half is waiting."
+    "🐞 **Report a bug, or an idea.** A few words, your save attached if you like, and a number to keep. That is all it takes.",
+    "💥 **Crashes no longer go unnoticed.** If the game stops abruptly, it offers to send the report. Nothing leaves without you.",
+    "🌱 **A gentler start.** New games open with four menus. The others arrive as you level up, each with a word of explanation. Your current game keeps everything.",
+    "🎖️ **The Wardens' Pass.** That is the new name of the season pass. Your levels and rewards do not change.",
+    "🛡️ **A cleaner arena.** Insulting names are refused, in French and in English."
   ]
 }
