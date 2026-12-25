@@ -1,12 +1,12 @@
 {
-  "v": "1.35.0",
-  "titre": "One week. One choice.",
-  "intro": "Wardens, your efforts finally have a payday. Raids now run on a weekly rhythm, and every Wednesday the Wardens' Vault opens for each of your heroes. The harder you pushed last week, the better what is waiting inside.",
+  "v": "1.36.0",
+  "titre": "No more free mythics.",
+  "intro": "Wardens, until today a mythic dungeon could fall the very day you hit level 80. That ends now. Normal, heroic and mythic are finally three different fights, and every step up has to be earned.",
   "points": [
-    "⚔️ **Weekly raids.** Each hero can defeat each boss once per week and per difficulty. Wipes never count, so keep trying. Every kill drops its full loot, more generous than before.",
-    "🎁 **The Wardens' Vault.** Up to nine slots, filled by raid bosses, heroic dungeons and keys, and feats out in the world. Each hero of level 60 and above picks one reward.",
-    "🌙 **Nothing you need?** Trade the vault for up to 90 moon shards instead.",
-    "✨ **One click for the whole guild.** Open every vault at once with the best pick for each hero, or let them open on their own.",
-    "🧭 **Always something to do.** Raid finished? Your group rolls straight into dungeons until Wednesday, and the To do panel shows who still has nothing in the vault."
+    "⛰️ **Real steps.** Each difficulty now asks for far better gear than the one before. Hit the wall, farm, upgrade, come back stronger.",
+    "🪤 **137 new traps.** Every dungeon and raid boss gains one on heroic, then another on mythic. Seventy-one bosses to relearn.",
+    "🎯 **Know before you go.** The recommended gear is written under every difficulty, and the game tells you what your group can hope for.",
+    "🗝️ **Keys follow the climb.** The recommended gear takes each key's powers into account.",
+    "🧭 **A smarter guide.** The To do panel says how much gear you are missing for the next step, and where to find it. Everything you already unlocked stays unlocked."
   ]
 }
