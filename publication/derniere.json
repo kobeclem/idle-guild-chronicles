@@ -1,9 +1,31 @@
 {
- "v": "1.41.0",
+ "v": "1.42.0",
  "date": "2026-12-25",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.42.0",
+   "date": "2026-12-25",
+   "titre": "Des noms bien à nous",
+   "points": [
+    "Les spécialisations ont maintenant des noms propres à Beaconwardens : Bastion, Frimas, Chef de meute, Peau de fer, Envoûteur… Seule Berserker garde le sien.",
+    "Une centaine de compétences et de talents changent aussi de nom, en français comme en anglais.",
+    "Rien d’autre ne bouge : mêmes effets, mêmes chiffres, mêmes icônes. Vos talents, vos priorités et votre équipement restent tels quels.",
+    "Perdu ? Les icônes n’ont pas changé, et le nom de chaque spécialisation s’affiche à côté de la classe sur la fiche du héros.",
+    "Donjons, en anglais : « Mythic+ » devient « Rising Mythic »."
+   ],
+   "en": {
+    "titre": "Names of our own",
+    "points": [
+     "Specializations now have names that belong to Beaconwardens: Bulwark, Rime, Packleader, Ironhide, Hexer… Only Berserker keeps its own.",
+     "About a hundred abilities and talents change names too, in both English and French.",
+     "Nothing else moves: same effects, same numbers, same icons. Your talents, priorities and gear stay exactly as they are.",
+     "Lost? Icons have not changed, and each specialization is shown next to the class on the hero sheet.",
+     "Dungeons: “Mythic+” is now “Rising Mythic”."
+    ]
+   }
+  },
   {
    "v": "1.41.0",
    "date": "2026-12-25",
@@ -199,36 +221,8 @@
      "The To do panel points out vaults to open, the raid of the week and heroes who have nothing yet for Wednesday."
     ]
    }
-  },
-  {
-   "v": "1.34.0",
-   "date": "2026-12-25",
-   "titre": "Cartes d’expérience et d’or : une seule équipe, et des vagues sans pitié",
-   "points": [
-    "Une seule équipe de cinq par ouverture : une fois entrée, plus personne d’autre n’y va avant la prochaine.",
-    "L’équipe est enfermée jusqu’à la fermeture. Personne ne la rejoint, personne n’en sort, sauf si vous changez sa mission.",
-    "Les vagues se multiplient au lieu de s’additionner : même la meilleure équipe finit par buter, reculer et réessayer.",
-    "Les gains ne s’emballent plus avec l’équipement : autour de deux fois l’expérience et deux à trois fois l’or d’une région.",
-    "Battue dès la première vague, une équipe la retrouve un peu plus faible à chaque essai : elle finit toujours par avancer.",
-    "Le jeu montre le combat de cette équipe dès qu’elle part, et aussi à l’ouverture du jeu ou au retour d’une absence.",
-    "Vous choisissez une seule équipe par carte pour y aller toute seule.",
-    "Les records d’avant sont ramenés à la vague de même difficulté."
-   ],
-   "en": {
-    "titre": "Experience and gold maps: a single team, and merciless waves",
-    "points": [
-     "A single team of five per opening: once it is in, nobody else goes there before the next one.",
-     "The team is locked in until closing. Nobody joins it, nobody leaves it, unless you change its mission.",
-     "Waves multiply instead of adding up: even the best team ends up hitting a wall, falling back and trying again.",
-     "Gains no longer explode with gear: about twice the experience and two to three times the gold of a region.",
-     "Beaten by the very first wave, a team finds it slightly weaker on each try: it always ends up moving forward.",
-     "The game shows this team's fight as soon as it leaves, and also when the game opens or when you come back.",
-     "You choose a single team per map to go there on its own.",
-     "Earlier records are brought back to the wave of the same difficulty."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.41.0.igcmaj",
- "taille": 823001
+ "fichier": "Beaconwardens-1.42.0.igcmaj",
+ "taille": 822530
 }

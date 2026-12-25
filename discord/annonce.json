@@ -1,12 +1,12 @@
 {
-  "v": "1.41.0",
-  "titre": "A hundred nights on watch.",
-  "intro": "Wardens, some of you hit level 300 of the pass in two days. We are impressed, and a little worried about your sleep. The Wardens' Pass is now a real climb.",
+  "v": "1.42.0",
+  "titre": "Names of our own.",
+  "intro": "Wardens, on the way to our January 31 release, your heroes get names that belong to Beaconwardens and to nobody else.",
   "points": [
-    "🏮 **100 levels.** The Wardens' Pass goes from 30 to 100 levels, and each one asks for a bit more than the last.",
-    "🌙 **A steadier pace.** The first points of the day are worth the most, later ones less and less. Raids always count in full. Expect about a month and a half for a large guild, with no end date.",
-    "🧸 **29 new rewards.** A rag bear, a two-hole ghost, a camp cook, a beekeeper, a walking thunderstorm, new weapon looks, auras, pet coats, frames and titles. The full pass line opens at our Steam release.",
-    "⏩ **Easy to browse.** Still one horizontal track, now with buttons to jump to your level or to the next item.",
-    "🎁 **Nothing is lost.** Up to level 30 you keep your level, beyond that you start again from 30. Your rewards and glimmers stay yours, and unclaimed bonus glimmers are paid out."
+    "🛡️ **29 specializations renamed.** Bulwark, Rime, Packleader, Ironhide, Nightdancer, Hexer and friends. Berserker looked at the list and refused to change.",
+    "📜 **About a hundred abilities and talents** follow, in both English and French.",
+    "🧮 **Same heroes, same numbers.** Effects, icons, talents, priorities and gear are exactly as you left them.",
+    "🗝️ **Rising Mythic.** That is the new name of the endless keys, for groups who think Mythic is a warm-up.",
+    "🎬 **Meet the classes.** Our new series of Shorts shows the ten classes and their three specializations, one class at a time. Which one is yours?"
   ]
 }
