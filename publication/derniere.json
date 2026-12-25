@@ -1,9 +1,35 @@
 {
- "v": "1.44.0",
- "date": "2026-12-25",
+ "v": "1.45.0",
+ "date": "2026-12-26",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.45.0",
+   "date": "2026-12-26",
+   "titre": "Toujours plus haut",
+   "points": [
+    "Classement des clés mythiques : qui monte le plus haut, chez tous les joueurs, tous donjons confondus ou donjon par donjon. Il recommence à chaque saison.",
+    "Un clic sur une guilde montre l’équipe de sa clé : les cinq héros, leur apparence, leur spécialisation et leur prestige.",
+    "Survolez leurs pièces pour voir statistiques, effets, gemmes et enchantements. « Voir ses talents » ouvre les deux arbres de chaque héros.",
+    "Pour y entrer : « Publier mes clés », une fois. Ensuite, vos meilleures clés partent toutes seules, même celles terminées pendant votre absence.",
+    "Il faut finir la clé dans les temps avec cinq héros de niveau 80. À clé égale, l’équipe la plus rapide passe devant. Les clés d’avant cette version ne comptent pas.",
+    "Rien n’est publié sans votre accord, et « Ne plus publier mes clés » retire tout.",
+    "« À faire » vous prévient quand une de vos clés peut entrer au classement. Vous le trouverez dans « Donjons et raids »."
+   ],
+   "en": {
+    "titre": "Ever higher",
+    "points": [
+     "Mythic key leaderboard: who climbs the highest among all players, across all dungeons or dungeon by dungeon. It starts over every season.",
+     "One click on a guild shows the team behind its key: the five heroes, their look, their specialization and their prestige.",
+     "Hover over their pieces to see stats, effects, gems and enchantments. “See talents” opens both trees of each hero.",
+     "To enter: “Publish my keys”, once. After that, your best keys go up on their own, even those completed while you were away.",
+     "You need to finish the key in time with five level 80 heroes. On equal keys, the faster team ranks first. Keys from before this version do not count.",
+     "Nothing is published without your consent, and “Stop publishing my keys” takes everything down.",
+     "“To do” tells you when one of your keys can enter the leaderboard. You will find it in “Dungeons and Raids”."
+    ]
+   }
+  },
   {
    "v": "1.44.0",
    "date": "2026-12-25",
@@ -187,40 +213,8 @@
      "Fixed: in raids, the long cooldowns panel no longer runs off the screen."
     ]
    }
-  },
-  {
-   "v": "1.37.0",
-   "date": "2026-12-25",
-   "titre": "Chaque monnaie a sa fiche",
-   "points": [
-    "Survolez une monnaie en haut de l’écran : sa fiche dit ce que c’est, où en gagner et où la dépenser. Chaque ligne y mène.",
-    "Un clic sur la monnaie va droit là où elle se dépense. Pour l’or, la fiche commence par ce que la guilde peut déjà se payer.",
-    "Les insignes de raid ont leur place en haut de l’écran dès que le hall des raids est ouvert.",
-    "Matériaux : la même fiche au survol, et un menu dans le sac pour en trouver, s’en servir ou vendre le surplus.",
-    "Prix en rouge, à la guilde comme à l’atelier : le survol dit où trouver ce qui manque.",
-    "Notifications du PC : un clic ouvre le jeu au bon endroit, sur le haut fait, l’objet, le coffre ou le rapport de la défaite.",
-    "Les messages à l’écran et les lignes du Journal se cliquent aussi.",
-    "Le cadre À faire signale les pièces utiles à vendre chez le Maître d’armes et le Colporteur lunaire.",
-    "Corrigé : les matériaux de deux régions de haut niveau ne servaient à rien. Ils entrent maintenant dans les fabrications les plus hautes.",
-    "Carnet, À quoi ça sert : toutes les monnaies réunies sur une page."
-   ],
-   "en": {
-    "titre": "Every currency has its card",
-    "points": [
-     "Hover over a currency at the top of the screen: its card tells you what it is, where to earn it and where to spend it. Every line takes you there.",
-     "Clicking the currency goes straight to where it is spent. For gold, the card starts with what the guild can already afford.",
-     "Raid badges have their place at the top of the screen as soon as the raid hall is open.",
-     "Materials: the same card on hover, and a menu in the bag to find more, use them or sell the surplus.",
-     "Prices in red, at the guild and in the workshop: hovering tells you where to find what is missing.",
-     "PC notifications: a click opens the game in the right place, on the achievement, the item, the vault or the defeat report.",
-     "On-screen messages and Log lines can be clicked too.",
-     "The To do panel points out useful pieces sold by the Weapon Master and the Moon Peddler.",
-     "Fixed: the materials of two high-level regions had no use at all. They now go into the highest crafts.",
-     "Guidebook, What is it for: all currencies gathered on one page."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.44.0.igcmaj",
- "taille": 825672
+ "fichier": "Beaconwardens-1.45.0.igcmaj",
+ "taille": 829515
 }

@@ -1,12 +1,13 @@
 {
-  "v": "1.44.0",
-  "titre": "Gold is calling. Who goes?",
-  "intro": "Wardens, the gold map and the experience map used to open without a word. From now on, they knock first.",
+  "v": "1.45.0",
+  "titre": "How high can you climb?",
+  "intro": "Wardens, your mythic keys were a secret between you and the beacon. Not anymore: the season's leaderboard is open, and first place is empty.",
   "points": [
-    "🗺️ **A map opens, you choose.** A window asks which group to send, with its heroes, its level or its damage, and what it is doing right now. One click, and it leaves.",
-    "⏳ **Ten seconds on the clock.** No answer? The game sends the most profitable team: the lowest-level one for experience, the one dealing the most damage for gold.",
-    "🙅 **“Nobody this time”** is a perfectly good answer. Everyone stays on their mission.",
-    "🏰 **Dungeons wait for you.** An interrupted dungeon now resumes at the same boss, timer included. Raids are never interrupted without your say.",
-    "⚙️ **Your rules.** On the world map, under “Gold” or “Experience”, pick the group that leaves without an answer, or turn the window off."
+    "🏆 **Mythic key leaderboard.** The highest key of every guild, across all dungeons or dungeon by dungeon. It starts over each season.",
+    "🔍 **See how they did it.** Click any guild to see its five heroes: specializations, prestige, every piece of gear with its stats, gems and enchantments, and both talent trees.",
+    "✍️ **Join in one click.** “Publish my keys”, once. After that your best keys go up on their own, even those finished while you were away.",
+    "⏱️ **The rules.** Finish in time with five level 80 heroes. On equal keys, the faster team ranks first. Keys from before this patch don't count, so everyone starts from zero.",
+    "🔒 **Your call.** Nothing is published without your consent, and one button takes it all down.",
+    "📍 You'll find it in “Dungeons and Raids”, tab “Key leaderboard”."
   ]
 }
