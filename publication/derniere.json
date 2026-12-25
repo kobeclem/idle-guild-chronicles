@@ -1,9 +1,37 @@
 {
- "v": "1.32.0",
+ "v": "1.33.0",
  "date": "2026-12-25",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.33.0",
+   "date": "2026-12-25",
+   "titre": "Forge, gemmes et enchantements pour tous les héros en un clic",
+   "points": [
+    "Nouvel onglet Tous les héros dans l’Artisanat : un bouton améliore à la forge, fabrique et pose les gemmes et les enchantements de toute la guilde. Les rituels lunaires aussi, si vous le voulez.",
+    "L’or et les matériaux vont d’abord là où ils rapportent le plus : héros des groupes, armes, pièces faites pour durer.",
+    "Le faire tout seul, au choix : dès qu’un héros change de pièce ou que la réserve se remplit, même jeu fermé.",
+    "Vous choisissez ce qui est gardé de côté : de quoi bâtir le prochain bâtiment, de l’or, et tant de chaque matériau.",
+    "L’atelier dit ce qui lui manque pour aller plus loin, et ce que chaque héros y a gagné.",
+    "Tout optimiser peut finir par l’atelier : une case de plus, et tout est fait d’une traite.",
+    "Les gemmes restées sur des pièces du sac sont reprises, sauf pièces verrouillées ou d’une tenue enregistrée.",
+    "Une trouvaille encore brute n’est plus prise pour une pièce en retard par les rituels automatiques."
+   ],
+   "en": {
+    "titre": "Forge, gems and enchantments for every hero in one click",
+    "points": [
+     "New All heroes tab in Crafting: one button upgrades at the forge, then crafts and places gems and enchantments for the whole guild. Lunar rituals too, if you want.",
+     "Gold and materials go first where they give the most: heroes in groups, weapons, pieces made to last.",
+     "Do it automatically, if you like: as soon as a hero changes a piece or the reserve fills up, even while the game is closed.",
+     "You choose what is kept aside: enough for the next building, some gold, and so much of each material.",
+     "The workshop tells you what it needs to go further, and what each hero gained.",
+     "Optimize all can end with the workshop: one more box to tick, and everything is done in one go.",
+     "Gems left on bag pieces are taken back, except on locked pieces or pieces of a saved outfit.",
+     "Automatic rituals no longer mistake a fresh, unforged find for an outdated piece."
+    ]
+   }
+  },
   {
    "v": "1.32.0",
    "date": "2026-12-25",
@@ -204,30 +232,8 @@
      "Groups: the left column shows available heroes first, sorted by role. Clicking an empty slot offers the available heroes."
     ]
    }
-  },
-  {
-   "v": "1.25.1",
-   "date": "2026-12-24",
-   "titre": "Les classes trop faibles remontent",
-   "points": [
-    "Dégâts rééquilibrés pour les vingt et une spécialisations qui frappent, mesurés du niveau 5 au niveau 80, sur un boss et en exploration. En exploration, à équipement égal, la plus faible faisait 45 % de la moyenne et la plus forte 151 % ; elles tiennent maintenant toutes entre 85 et 105 %.",
-    "Les plus renforcées contre les meutes : Affliction, Malédiction, Destruction, Sauvagerie, Assassinat, Feu, Survie et Maîtrise des bêtes. Combat, Arcanes, Givre et Démonologie, qui dominaient en meute, sont ramenées dans le rang.",
-    "Poisons, saignements et malédictions ne sont plus gaspillés sur un ennemi qui va tomber : le héros frappe directement à la place. La condition « Temps à vivre de la cible » est aussi disponible dans vos propres priorités.",
-    "Dix spécialisations apprennent leur attaque de zone plus tôt, entre les niveaux 6 et 9.",
-    "Les groupes tuant plus vite, chaque niveau demande environ 20 % d’expérience en plus : l’aventure garde ses 200 heures environ. Vos niveaux et votre expérience sont conservés.",
-    "Le détail d’une compétence de zone (touche Alt) donne le vrai coefficient appliqué à chaque cible en meute.",
-    "Caserne : 25 héros au niveau maximum au lieu de 24, soit cinq groupes complets. Les trois derniers niveaux donnent 15, 20 puis 25 places."
-   ],
-   "en": {
-    "titre": "Weaker classes catch up",
-    "points": [
-     "Damage rebalanced for the twenty-one damage specializations, measured from level 5 to level 80, on a boss and while exploring.",
-     "Poisons, bleeds and curses are no longer wasted on an enemy about to fall.",
-     "Barracks: 25 heroes at maximum level instead of 24, or five full groups."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.32.0.igcmaj",
- "taille": 777627
+ "fichier": "Beaconwardens-1.33.0.igcmaj",
+ "taille": 783680
 }
