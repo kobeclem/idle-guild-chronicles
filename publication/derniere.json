@@ -1,9 +1,41 @@
 {
- "v": "1.36.0",
+ "v": "1.37.0",
  "date": "2026-12-25",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.37.0",
+   "date": "2026-12-25",
+   "titre": "Chaque monnaie a sa fiche",
+   "points": [
+    "Survolez une monnaie en haut de l’écran : sa fiche dit ce que c’est, où en gagner et où la dépenser. Chaque ligne y mène.",
+    "Un clic sur la monnaie va droit là où elle se dépense. Pour l’or, la fiche commence par ce que la guilde peut déjà se payer.",
+    "Les insignes de raid ont leur place en haut de l’écran dès que le hall des raids est ouvert.",
+    "Matériaux : la même fiche au survol, et un menu dans le sac pour en trouver, s’en servir ou vendre le surplus.",
+    "Prix en rouge, à la guilde comme à l’atelier : le survol dit où trouver ce qui manque.",
+    "Notifications du PC : un clic ouvre le jeu au bon endroit, sur le haut fait, l’objet, le coffre ou le rapport de la défaite.",
+    "Les messages à l’écran et les lignes du Journal se cliquent aussi.",
+    "Le cadre À faire signale les pièces utiles à vendre chez le Maître d’armes et le Colporteur lunaire.",
+    "Corrigé : les matériaux de deux régions de haut niveau ne servaient à rien. Ils entrent maintenant dans les fabrications les plus hautes.",
+    "Carnet, À quoi ça sert : toutes les monnaies réunies sur une page."
+   ],
+   "en": {
+    "titre": "Every currency has its card",
+    "points": [
+     "Hover over a currency at the top of the screen: its card tells you what it is, where to earn it and where to spend it. Every line takes you there.",
+     "Clicking the currency goes straight to where it is spent. For gold, the card starts with what the guild can already afford.",
+     "Raid badges have their place at the top of the screen as soon as the raid hall is open.",
+     "Materials: the same card on hover, and a menu in the bag to find more, use them or sell the surplus.",
+     "Prices in red, at the guild and in the workshop: hovering tells you where to find what is missing.",
+     "PC notifications: a click opens the game in the right place, on the achievement, the item, the vault or the defeat report.",
+     "On-screen messages and Log lines can be clicked too.",
+     "The To do panel points out useful pieces sold by the Weapon Master and the Moon Peddler.",
+     "Fixed: the materials of two high-level regions had no use at all. They now go into the highest crafts.",
+     "Guidebook, What is it for: all currencies gathered on one page."
+    ]
+   }
+  },
   {
    "v": "1.36.0",
    "date": "2026-12-25",
@@ -207,36 +239,8 @@
      "On the world map, a group that went there is shown in that place, with its fight live and a “Watch the fight” button. No more heroes in two places at once."
     ]
    }
-  },
-  {
-   "v": "1.29.0",
-   "date": "2026-12-24",
-   "titre": "Le jeu devient Beaconwardens, et parle anglais",
-   "points": [
-    "Idle Guild Chronicles s’appelle maintenant Beaconwardens. Rien d’autre ne change : votre partie et vos mises à jour continuent comme avant.",
-    "Le jeu est entièrement traduit en anglais : menus, compétences, talents, objets, monstres, tutoriel, rapports de combat et lanceur.",
-    "La langue se choisit sur l’écran titre, dans Paramètres › Jeu › Langue, ou dans les réglages du lanceur. Une partie en cours reste en français tant que vous ne changez rien.",
-    "Changer de langue ne touche pas à votre partie : vos objets et vos titres changent de nom et retrouvent l’ancien au retour. Les noms que vous avez choisis ne bougent pas.",
-    "Nouveau cadre « Autres compagnies » : le combat de chaque autre groupe en direct, la vie de ses héros, son boss et son avancée. Un clic l’affiche au premier plan.",
-    "Deux boutons dans ce cadre : l’un pour voir ou cacher le direct, l’autre pour choisir entre images et lignes. Il se déplace et se règle comme les autres.",
-    "Dégâts et soins par seconde abrégés à partir de mille : 1,2k, 48,6k, 1,25M. De même pour les dégâts affichés pendant le combat. Les infobulles gardent le chiffre exact.",
-    "Application Windows : « Tout effacer » (Paramètres › Sauvegardes) relance bien le jeu."
-   ],
-   "en": {
-    "titre": "The game becomes Beaconwardens, and speaks English",
-    "points": [
-     "Idle Guild Chronicles is now called Beaconwardens. Nothing else changes: your game and your updates carry on as before.",
-     "The whole game is now in English: menus, abilities, talents, items, monsters, tutorial, combat reports and launcher.",
-     "Pick the language on the title screen, in Settings › Game › Language, or in the launcher settings. An existing game stays in French until you change it.",
-     "Changing the language does not affect your game: your items and titles are renamed, and get their old names back if you return. Names you chose never change.",
-     "New “Other companies” frame: every other group's fight live, its heroes' health, its boss and its progress. One click brings it to the front.",
-     "Two buttons in that frame: one to show or hide the live view, the other to choose between pictures and lines. It moves and resizes like the others.",
-     "Damage and healing per second are shortened from one thousand: 1.2k, 48.6k, 1.25M. So are the damage numbers shown during combat. Tooltips keep the exact figure.",
-     "Windows app: “Erase everything” (Settings › Saves) now restarts the game properly."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.36.0.igcmaj",
- "taille": 797846
+ "fichier": "Beaconwardens-1.37.0.igcmaj",
+ "taille": 803586
 }

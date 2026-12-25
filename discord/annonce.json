@@ -1,12 +1,12 @@
 {
-  "v": "1.36.0",
-  "titre": "No more free mythics.",
-  "intro": "Wardens, until today a mythic dungeon could fall the very day you hit level 80. That ends now. Normal, heroic and mythic are finally three different fights, and every step up has to be earned.",
+  "v": "1.37.0",
+  "titre": "Follow the money.",
+  "intro": "Wardens, no more wondering what that shiny thing at the top of the screen is for. Every currency in the game now explains itself, and takes you exactly where you need to go.",
   "points": [
-    "⛰️ **Real steps.** Each difficulty now asks for far better gear than the one before. Hit the wall, farm, upgrade, come back stronger.",
-    "🪤 **137 new traps.** Every dungeon and raid boss gains one on heroic, then another on mythic. Seventy-one bosses to relearn.",
-    "🎯 **Know before you go.** The recommended gear is written under every difficulty, and the game tells you what your group can hope for.",
-    "🗝️ **Keys follow the climb.** The recommended gear takes each key's powers into account.",
-    "🧭 **A smarter guide.** The To do panel says how much gear you are missing for the next step, and where to find it. Everything you already unlocked stays unlocked."
+    "🪙 **Every currency has its card.** Hover over gold, seals, badges or moon shards: what it is, where to earn it, where to spend it.",
+    "👉 **One click and you are there.** Click a currency to go straight to where it is spent, or pick any line of its card.",
+    "🧱 **Materials too.** The bag now tells you where to find more, what they are for, and lets you sell the surplus.",
+    "🔔 **Notifications that lead somewhere.** Click a PC notification and the game opens on the achievement, the item, the vault or the defeat report.",
+    "🔧 **Fixed.** The materials of two high-level regions had no use at all. The highest crafts now ask for them."
   ]
 }
