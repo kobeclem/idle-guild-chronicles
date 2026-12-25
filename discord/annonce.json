@@ -1,12 +1,12 @@
 {
-  "v": "1.39.0",
-  "titre": "Tell us everything.",
-  "intro": "Wardens, this one is about you. Found a bug? Got an idea? There is now a ladybug at the top right of your screen, and it goes straight to us.",
+  "v": "1.40.0",
+  "titre": "One tour at a time.",
+  "intro": "Wardens, you asked, we split it. Dungeons are dungeons, raids are raids, and your groups no longer wander from one into the other.",
   "points": [
-    "🐞 **Report a bug, or an idea.** A few words, your save attached if you like, and a number to keep. That is all it takes.",
-    "💥 **Crashes no longer go unnoticed.** If the game stops abruptly, it offers to send the report. Nothing leaves without you.",
-    "🌱 **A gentler start.** New games open with four menus. The others arrive as you level up, each with a word of explanation. Your current game keeps everything.",
-    "🎖️ **The Wardens' Pass.** That is the new name of the season pass. Your levels and rewards do not change.",
-    "🛡️ **A cleaner arena.** Insulting names are refused, in French and in English."
+    "🚪 **Two separate tours.** Dungeons on one side, raids on the other. The mixed tour is gone, and the Raids tab only shows raids.",
+    "🔁 **Back to work after the raid.** Once the week's raids are done, each group returns to what it was doing, right where it left off.",
+    "👑 **Who leads?** If a linked group already runs the raids, the window tells you which one and takes you there.",
+    "📋 **To do keeps an eye out.** A group back from its raids with nothing to do is pointed out straight away.",
+    "🔔 **The right name on your notifications.** Windows now says Beaconwardens, even if you installed the game before it was renamed."
   ]
 }
