@@ -1,9 +1,35 @@
 {
- "v": "1.46.0",
+ "v": "1.47.0",
  "date": "2026-12-26",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.47.0",
+   "date": "2026-12-26",
+   "titre": "L’honneur des raids",
+   "points": [
+    "Les ensembles de classe viennent uniquement des raids : un ensemble au premier, un au deuxième, le plus fort aux deux derniers.",
+    "Une pièce d’ensemble ne se porte plus que par sa classe. L’infobulle dit laquelle.",
+    "Les donjons, les clés et l’Intendant des sceaux donnent des pièces ordinaires à la place. L’Intendant en a huit à chaque arrivage.",
+    "Le Maître d’armes ouvre à votre première victoire en raid. Il vend les ensembles des raids que vous avez entamés, contre des insignes.",
+    "Vos pièces d’ensemble restent à vous. Celles qu’un héros d’une autre classe portait deviennent celles de sa classe, sans rien perdre.",
+    "Jeu fermé : les deux premières heures d’une absence comptent en entier, les six suivantes aux trois quarts, le reste à moitié. Revenir plusieurs fois par jour rapporte donc bien plus qu’une.",
+    "Jeu ouvert, même réduit, tout compte toujours en entier. Au retour, une fenêtre dit combien de temps vos groupes ont joué."
+   ],
+   "en": {
+    "titre": "Raid honors",
+    "points": [
+     "Class sets now come only from raids: one set in the first, one in the second, the strongest in the last two.",
+     "A set piece can only be worn by its own class. The tooltip tells you which one.",
+     "Dungeons, keys and the Seal Quartermaster give ordinary pieces instead. The Quartermaster has eight in every delivery.",
+     "The Weapon Master opens with your first raid victory. He sells the sets of the raids you have started, in exchange for badges.",
+     "Your set pieces stay yours. Those worn by a hero of another class become that hero’s class set, and lose nothing.",
+     "With the game closed: the first two hours away count in full, the next six at three quarters, the rest at half. Coming back several times a day therefore pays far more than once.",
+     "With the game open, even minimized, everything still counts in full. When you return, a window tells you how long your groups played."
+    ]
+   }
+  },
   {
    "v": "1.46.0",
    "date": "2026-12-26",
@@ -183,34 +209,8 @@
      "Windows notifications now carry the name Beaconwardens, even if you installed the game before it was renamed."
     ]
    }
-  },
-  {
-   "v": "1.39.0",
-   "date": "2026-12-25",
-   "titre": "Dites-nous tout",
-   "points": [
-    "Signaler un bug : la coccinelle, en haut à droite. Racontez, joignez votre partie si vous voulez, et gardez le numéro. Les idées sont les bienvenues aussi.",
-    "Si le jeu s’arrête brutalement ou rencontre une erreur, il propose d’envoyer le rapport. Rien ne part sans vous.",
-    "Nouvelles parties : quatre menus au départ, puis un nouveau dès qu’il devient utile, avec un mot d’explication. Votre partie actuelle garde tout.",
-    "Pour tout voir dès le début : Paramètres, Menus, Tout montrer.",
-    "Le passe de saison s’appelle maintenant Passe des Veilleurs. Vos niveaux et vos récompenses ne changent pas.",
-    "Arène : les noms insultants sont refusés, en français comme en anglais.",
-    "À propos, Vos données : ce qui reste chez vous, ce qui part en ligne, et comment l’effacer."
-   ],
-   "en": {
-    "titre": "Tell us everything",
-    "points": [
-     "Report a bug: the ladybug, at the top right. Tell us what happened, attach your save if you like, and keep the number. Ideas are welcome too.",
-     "If the game stops abruptly or hits an error, it offers to send the report. Nothing leaves without you.",
-     "New games: four menus at the start, then a new one as soon as it becomes useful, with a word of explanation. Your current game keeps everything.",
-     "To see everything from the start: Settings, Menus, Show all.",
-     "The season pass is now called the Wardens' Pass. Your levels and rewards do not change.",
-     "Arena: insulting names are refused, in French and in English.",
-     "About, Your data: what stays with you, what goes online, and how to erase it."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.46.0.igcmaj",
- "taille": 829970
+ "fichier": "Beaconwardens-1.47.0.igcmaj",
+ "taille": 831815
 }

@@ -1,13 +1,13 @@
 {
-  "v": "1.46.0",
-  "titre": "The long climb begins",
-  "intro": "Wardens, you told us the summit was too close. We moved it. Reaching level 80 is now the halfway point, not the finish line.",
+  "v": "1.47.0",
+  "titre": "Raid honors",
+  "intro": "Wardens, class sets are trophies again. If you see one on a hero, you know exactly where that hero has been.",
   "points": [
-    "⛰️ **A real endgame.** From level 80, opening mythic raids now takes around 200 hours, up from about 50.",
-    "🗝️ **Every raid difficulty is a full tier.** Clear all four raids on normal to open heroic, then all four on heroic to open mythic. Heroic and mythic need level 80 heroes.",
-    "🐉 **Stronger bosses, better loot.** Raids hit harder, above all on heroic and mythic. In return, both drop higher gear than before.",
-    "💎 **Rarer drops in dungeons.** Heroic, mythic and key dungeons leave fewer pieces, and the Seal Quartermaster charges more. Raids and the Wednesday vault are the way up.",
-    "🤝 **Nothing is taken away.** Raids you had already opened stay open, and your gear is untouched.",
-    "📋 **“To do” keeps count** of the heroic raids left before mythic."
+    "🏆 **Sets are won in raids.** One set in the first raid, one in the second, the strongest in the last two. Dungeons, keys and the Seal Quartermaster now give ordinary pieces instead.",
+    "🛡️ **To each class its own.** A set piece can only be worn by its class, and the tooltip tells you which one.",
+    "⚔️ **The Weapon Master opens with your first raid victory** and sells the sets of the raids you have started.",
+    "🤝 **You keep every piece you own.** If a hero was wearing another class's set, it becomes that hero's own class set and loses nothing.",
+    "🌙 **Active wardens earn more.** With the game closed, the first 2 hours count in full, the next 6 at 75%, the rest at 50%. The more often you drop by, the more you earn.",
+    "🔥 **Game open? Full rate, always**, even minimized."
   ]
 }
