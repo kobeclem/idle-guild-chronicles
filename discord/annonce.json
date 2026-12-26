@@ -1,12 +1,14 @@
 {
-  "v": "1.48.0",
-  "titre": "Your rank, dungeon by dungeon",
-  "intro": "Wardens, being first overall is one thing. Being first in the Sunken Temple is another. Now you can chase both.",
+  "v": "1.49.0",
+  "titre": "The guild's mark",
+  "intro": "Wardens, some gear is looted. The best of it is signed. Your artisans can now craft pieces no boss will ever drop, made for one hero and one specialization.",
   "points": [
-    "👑 **Your rank in every dungeon.** The key leaderboard now lists your twelve dungeons side by side, with your best key and your place in each one.",
-    "🖱️ **One click opens that dungeon's leaderboard**, with every team, its gear and its talents.",
-    "🔧 **No more keys stuck on \"Pending\".** The game now keeps the team behind every record.",
-    "🗝️ **Already have a stuck key?** Complete any key in time in that dungeon, even a lower one, and you are on the board. The \"To do\" list tells you how many are left.",
-    "📜 **Clear answers.** If the service turns a key down, the game tells you why."
+    "🔨 **Signed pieces.** At level 80, craft two best-in-slot pieces per hero. Not in dungeons, not in raids, not in the vault.",
+    "⚔️ **30 new effects, one per specialization**, on a belt, bracers or boots depending on the class.",
+    "📿 **A signed necklace you design yourself.** Nine effects to choose from, and the game tells you which one suits the hero best.",
+    "⚖️ **Two per hero, never more.** Class sets, weapons, rings and trinkets still come from loot.",
+    "🏅 **Hallmarks.** Every piece needs one: three each Wednesday, more from raids and keys in time. Disenchant a piece and you get it back.",
+    "📈 **Five ranks, item level 200 to 260.** Raid progress opens the next ones, and the last one makes the piece mythic.",
+    "🧵 **Tailoring and leatherworking now level on their own**, from the cloth and hides you gather and the gear you break down or upgrade."
   ]
 }

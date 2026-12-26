@@ -1,9 +1,37 @@
 {
- "v": "1.48.0",
+ "v": "1.49.0",
  "date": "2026-12-26",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.49.0",
+   "date": "2026-12-26",
+   "titre": "La marque de la guilde",
+   "points": [
+    "Pièces signées : au niveau 80, vos artisans fabriquent deux pièces par héros que ni les donjons, ni les raids, ni le coffre ne donnent.",
+    "La pièce de sa classe (ceinture, brassards ou bottes) porte un effet différent pour chacune des trente spécialisations. Le collier signé porte l’effet que vous choisissez parmi neuf, et le jeu dit lequel lui va le mieux.",
+    "Deux par héros, jamais plus : ensembles, armes, anneaux, bijoux et capes viennent toujours du butin.",
+    "Il faut un poinçon par pièce : trois chaque mercredi, un par raid terminé et par difficulté, un par palier de clé dans les temps (+5, +10, +15, +20). Défaire la pièce le rend.",
+    "Cinq rangs, de 200 à 260 de niveau d’objet. Avancer dans les raids et le métier ouvre les suivants, et le dernier rend la pièce mythique.",
+    "Artisanat > Pièces signées : toute la guilde sur un écran, un bouton pour tout faire au mieux, ou tout seul. La nouvelle pièce reprend la forge, les gemmes et l’enchantement de celle qu’elle remplace.",
+    "La couture et le travail du cuir montent tout seuls : étoffes et peaux ramassées en mission, pièces défaites ou améliorées. La forge et la joaillerie en profitent aussi.",
+    "« Équiper au mieux » comptait deux fois les bonus d’ensemble des héros déjà optimisés : corrigé."
+   ],
+   "en": {
+    "titre": "The guild’s mark",
+    "points": [
+     "Signed pieces: at level 80, your artisans craft two pieces per hero that neither dungeons, raids nor the vault can give.",
+     "The class piece (belt, bracers or boots) carries a different effect for each of the thirty specializations. The signed necklace carries the effect you choose among nine, and the game tells you which one suits the hero best.",
+     "Two per hero, never more: sets, weapons, rings, trinkets and cloaks still come from loot.",
+     "Each piece needs a hallmark: three every Wednesday, one per completed raid and difficulty, one per key milestone in time (+5, +10, +15, +20). Disenchanting the piece gives it back.",
+     "Five ranks, from item level 200 to 260. Progressing in raids and in the profession opens the next ones, and the last one makes the piece mythic.",
+     "Crafting > Signed pieces: the whole guild on one screen, one button to do everything at best, or fully automatic. The new piece takes over the forge level, gems and enchantment of the one it replaces.",
+     "Tailoring and leatherworking level up on their own: cloth and hides gathered on missions, pieces disenchanted or upgraded. Forging and jewelcrafting benefit too.",
+     "“Equip best gear” counted set bonuses twice for heroes already optimized: fixed."
+    ]
+   }
+  },
   {
    "v": "1.48.0",
    "date": "2026-12-26",
@@ -181,34 +209,8 @@
      "Dungeons: “Mythic+” is now “Rising Mythic”."
     ]
    }
-  },
-  {
-   "v": "1.41.0",
-   "date": "2026-12-25",
-   "titre": "Cent nuits de veille",
-   "points": [
-    "Le Passe des Veilleurs compte maintenant cent niveaux, contre trente jusqu’ici.",
-    "Il monte bien plus lentement : chaque niveau demande plus de points que le précédent, de 117 pour le premier à 1 800 pour le centième.",
-    "Rythme du jour : les premiers points de la journée rapportent le plus, les suivants de moins en moins. Les raids comptent toujours en entier.",
-    "Comptez environ un mois et demi pour une grande guilde. Toujours pas de date de fin.",
-    "Vingt-neuf récompenses de plus : l’ours de chiffon, le fantôme à deux trous, l’apiculteur, la tête d’orage, trois séries d’armes, des auras, des robes de familier, des cadres et des titres.",
-    "La piste reste horizontale, avec des boutons pour aller à votre niveau, au prochain article, ou aux niveaux 1, 25, 50, 75 et 100.",
-    "Votre passe : jusqu’au niveau 30, vous gardez votre niveau. Au-delà, vous repartez du niveau 30. Vos récompenses et vos lueurs restent à vous, et les lueurs qui vous attendaient sont versées."
-   ],
-   "en": {
-    "titre": "A hundred nights on watch",
-    "points": [
-     "The Wardens’ Pass now has one hundred levels, up from thirty.",
-     "It climbs much more slowly: each level asks for more points than the last, from 117 for the first to 1,800 for the hundredth.",
-     "Today’s pace: the first points of the day are worth the most, later ones less and less. Raids always count in full.",
-     "Expect about a month and a half for a large guild. Still no end date.",
-     "Twenty-nine more rewards: the rag bear, the two-hole ghost, the beekeeper, the stormhead, three weapon sets, auras, pet coats, frames and titles.",
-     "The track is still horizontal, with buttons to jump to your level, to the next item, or to levels 1, 25, 50, 75 and 100.",
-     "Your pass: up to level 30, you keep your level. Beyond that, you start again from level 30. Your rewards and glimmers stay yours, and any glimmers waiting for you are paid out."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.48.0.igcmaj",
- "taille": 832725
+ "fichier": "Beaconwardens-1.49.0.igcmaj",
+ "taille": 846872
 }
