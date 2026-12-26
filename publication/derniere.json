@@ -1,9 +1,35 @@
 {
- "v": "1.45.0",
+ "v": "1.46.0",
  "date": "2026-12-26",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.46.0",
+   "date": "2026-12-26",
+   "titre": "La longue ascension",
+   "points": [
+    "Le haut niveau dure bien plus longtemps. Après le niveau 80, il faut maintenant environ 200 heures pour ouvrir les raids mythiques, contre 50 avant.",
+    "Chaque difficulté de raid est un palier entier : les quatre raids en normal ouvrent les quatre en héroïque, et les quatre en héroïque ouvrent les quatre en mythique.",
+    "Les raids héroïques et mythiques demandent des héros de niveau 80.",
+    "Les boss de raid sont plus forts, surtout en héroïque et en mythique. En échange, ces deux difficultés laissent un butin plus haut qu’avant.",
+    "Les donjons héroïques, mythiques et à clé laissent moins de pièces, et l’Intendant des sceaux vend plus cher au haut niveau. Les raids et le coffre du mercredi redeviennent le vrai chemin.",
+    "Ce que vous aviez déjà ouvert le reste, et vos pièces ne changent pas.",
+    "« À faire » dit combien de raids héroïques il vous reste avant le mythique."
+   ],
+   "en": {
+    "titre": "The long climb",
+    "points": [
+     "Endgame lasts much longer. After level 80, it now takes about 200 hours to open mythic raids, up from 50.",
+     "Each raid difficulty is a full tier: the four raids on normal open all four on heroic, and the four on heroic open all four on mythic.",
+     "Heroic and mythic raids require level 80 heroes.",
+     "Raid bosses are stronger, especially on heroic and mythic. In return, these two difficulties drop higher loot than before.",
+     "Heroic, mythic and key dungeons drop fewer pieces, and the Seal Quartermaster charges more at high level. Raids and the Wednesday vault are the real path again.",
+     "What you had already opened stays open, and your gear does not change.",
+     "“To do” tells you how many heroic raids you still need before mythic."
+    ]
+   }
+  },
   {
    "v": "1.45.0",
    "date": "2026-12-26",
@@ -183,38 +209,8 @@
      "About, Your data: what stays with you, what goes online, and how to erase it."
     ]
    }
-  },
-  {
-   "v": "1.38.0",
-   "date": "2026-12-25",
-   "titre": "Plus personne n’attend au camp",
-   "points": [
-    "Raids à plusieurs groupes : deux groupes de cinq se retrouvent pour un raid à dix, sans former un troisième groupe.",
-    "Le raid fini, chacun reprend sa mission où il en était. Un donjon interrompu repart au même boss.",
-    "Faire le tour : les raids ensemble, puis un donjon par groupe en même temps. Le mercredi, tout le monde se retrouve, même jeu fermé.",
-    "Pour les lier : Raids avec, dans l’écran des raids, le tour automatique ou l’écran Groupes. Jusqu’à quatre groupes pour un raid à vingt.",
-    "Un groupe de dix se coupe en deux équipes de cinq d’un clic, avec un protecteur et un soigneur dans chacune. Un raid en cours continue.",
-    "Groupes automatiques : les raids se forment en équipes de cinq réunies, au choix.",
-    "À droite de l’écran, on voit avec qui le groupe est en raid et ce que chacun fera ensuite.",
-    "Le cadre À faire signale un groupe dont la moitié attend, et les groupes à réunir pour les raids.",
-    "Corrigé : en raid, le cadre des longues recharges ne dépasse plus de l’écran."
-   ],
-   "en": {
-    "titre": "Nobody waits at camp anymore",
-    "points": [
-     "Joint raids: two groups of five come together for a ten-hero raid, with no need for a third group.",
-     "Once the raid is over, each group resumes its mission where it left off. An interrupted dungeon restarts at the same boss.",
-     "Run the tour: raids together, then one dungeon per group at the same time. On Wednesday everyone meets up again, even with the game closed.",
-     "To link them: Raids with, on the raid screen, in the automatic tour or on the Groups screen. Up to four groups for a twenty-hero raid.",
-     "A group of ten splits into two teams of five in one click, with a tank and a healer in each. A raid in progress goes on.",
-     "Automatic groups: raids can be formed as joined teams of five.",
-     "On the right of the screen, see who the group is raiding with and what each one will do next.",
-     "The To do panel points out a group whose other half is waiting, and groups to bring together for raids.",
-     "Fixed: in raids, the long cooldowns panel no longer runs off the screen."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.45.0.igcmaj",
- "taille": 829515
+ "fichier": "Beaconwardens-1.46.0.igcmaj",
+ "taille": 829970
 }
