@@ -1,9 +1,31 @@
 {
- "v": "1.47.0",
+ "v": "1.48.0",
  "date": "2026-12-26",
  "coquille": "1.3.0",
  "sauvegarde": 5,
  "notes": [
+  {
+   "v": "1.48.0",
+   "date": "2026-12-26",
+   "titre": "Votre place, donjon par donjon",
+   "points": [
+    "Classement des clés : « Vos clés de la saison » montre maintenant votre place dans chaque donjon, et en général. Un clic affiche le classement du donjon.",
+    "Des clés restaient « En attente » pour toujours : la partie n’avait gardé que quatre équipes. Toutes sont gardées désormais.",
+    "Pour les clés déjà bloquées, terminez-en une dans les temps dans le même donjon, même plus basse : elle entre au classement. « À faire » vous dit combien il en reste.",
+    "Une clé refusée par le service est signalée, avec la raison.",
+    "Le message d’arrivée au classement donne vos deux places : dans le donjon, et en général."
+   ],
+   "en": {
+    "titre": "Your rank, dungeon by dungeon",
+    "points": [
+     "Key leaderboard: “Your keys this season” now shows your rank in each dungeon, and overall. One click opens that dungeon’s leaderboard.",
+     "Some keys stayed “Pending” forever: the game had kept only four teams. It now keeps them all.",
+     "For keys that are already stuck, complete one in time in the same dungeon, even a lower one: it enters the leaderboard. “To do” tells you how many are left.",
+     "A key refused by the service is now flagged, with the reason.",
+     "The message shown when a key enters the leaderboard gives both your ranks: in the dungeon, and overall."
+    ]
+   }
+  },
   {
    "v": "1.47.0",
    "date": "2026-12-26",
@@ -185,32 +207,8 @@
      "Your pass: up to level 30, you keep your level. Beyond that, you start again from level 30. Your rewards and glimmers stay yours, and any glimmers waiting for you are paid out."
     ]
    }
-  },
-  {
-   "v": "1.40.0",
-   "date": "2026-12-25",
-   "titre": "Chacun son tour",
-   "points": [
-    "Tour automatique : les donjons d’un côté, les raids de l’autre. Le tour qui mêlait les deux n’existe plus.",
-    "L’onglet Raids ne montre plus que des raids, et ce tour ne passe plus jamais aux donjons.",
-    "Une fois les raids faits, chaque groupe reprend ce qu’il faisait avant de partir : son tour des donjons au même endroit, son exploration… Sans mission, il rentre à la guilde et « À faire » vous le rappelle.",
-    "Un groupe lié mène déjà les raids ? La fenêtre dit lequel, et vous y emmène.",
-    "Vos tours en cours continuent : un tour mélangé devient un tour des donjons, après le raid commencé.",
-    "Notifications de Windows : elles portent maintenant le nom Beaconwardens, même si vous avez installé le jeu avant son changement de nom."
-   ],
-   "en": {
-    "titre": "One tour at a time",
-    "points": [
-     "Automatic tour: dungeons on one side, raids on the other. The tour that mixed both is gone.",
-     "The Raids tab only shows raids, and that tour never moves on to dungeons.",
-     "Once the raids are done, each group goes back to what it was doing before: its dungeon tour, at the same spot, its exploration… Without a mission, it returns to the guild and “To do” reminds you.",
-     "A linked group already leads the raids? The window says which one, and takes you there.",
-     "Your current tours go on: a mixed tour becomes a dungeon tour, after the raid in progress.",
-     "Windows notifications now carry the name Beaconwardens, even if you installed the game before it was renamed."
-    ]
-   }
   }
  ],
- "fichier": "Beaconwardens-1.47.0.igcmaj",
- "taille": 831815
+ "fichier": "Beaconwardens-1.48.0.igcmaj",
+ "taille": 832725
 }

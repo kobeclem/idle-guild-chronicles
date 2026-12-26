@@ -1,13 +1,12 @@
 {
-  "v": "1.47.0",
-  "titre": "Raid honors",
-  "intro": "Wardens, class sets are trophies again. If you see one on a hero, you know exactly where that hero has been.",
+  "v": "1.48.0",
+  "titre": "Your rank, dungeon by dungeon",
+  "intro": "Wardens, being first overall is one thing. Being first in the Sunken Temple is another. Now you can chase both.",
   "points": [
-    "🏆 **Sets are won in raids.** One set in the first raid, one in the second, the strongest in the last two. Dungeons, keys and the Seal Quartermaster now give ordinary pieces instead.",
-    "🛡️ **To each class its own.** A set piece can only be worn by its class, and the tooltip tells you which one.",
-    "⚔️ **The Weapon Master opens with your first raid victory** and sells the sets of the raids you have started.",
-    "🤝 **You keep every piece you own.** If a hero was wearing another class's set, it becomes that hero's own class set and loses nothing.",
-    "🌙 **Active wardens earn more.** With the game closed, the first 2 hours count in full, the next 6 at 75%, the rest at 50%. The more often you drop by, the more you earn.",
-    "🔥 **Game open? Full rate, always**, even minimized."
+    "👑 **Your rank in every dungeon.** The key leaderboard now lists your twelve dungeons side by side, with your best key and your place in each one.",
+    "🖱️ **One click opens that dungeon's leaderboard**, with every team, its gear and its talents.",
+    "🔧 **No more keys stuck on \"Pending\".** The game now keeps the team behind every record.",
+    "🗝️ **Already have a stuck key?** Complete any key in time in that dungeon, even a lower one, and you are on the board. The \"To do\" list tells you how many are left.",
+    "📜 **Clear answers.** If the service turns a key down, the game tells you why."
   ]
 }
